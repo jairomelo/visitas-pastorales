@@ -145,9 +145,9 @@
 <section class="hero card">
   <div class="hero-top">
     <div>
-      <h1>Buscador híbrido y archivo documental</h1>
+      <h1>Buscador y archivo documental</h1>
       <p class="lead">
-        Explora <strong>9 documentos</strong> (1778–1784) de las visitas pastorales del obispo
+        Explora <strong>{corpus.documents.length} documentos</strong> (1778–1784) de las visitas pastorales del obispo
         Joseph Gregorio Alonso de Ortigosa en el obispado de Antequera (Oaxaca), procedentes del
         Archivo General de Indias (<em>AGI, México, 2588</em>).
       </p>
@@ -229,7 +229,6 @@
   </form>
 
   <div class="questions-block">
-    <p class="questions-heading">Preguntas analíticas de investigación:</p>
     <div class="questions-list">
       {#each questions as q}
         <button
