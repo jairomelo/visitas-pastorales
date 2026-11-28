@@ -89,12 +89,8 @@
       <dd>{doc.date_display}</dd>
     </div>
     <div>
-      <dt>Atribución de transcripción</dt>
+      <dt>Transcripción</dt>
       <dd>{doc.researcher}</dd>
-    </div>
-    <div>
-      <dt>Archivo fuente</dt>
-      <dd><code>{doc.source_file}</code></dd>
     </div>
   </dl>
 
