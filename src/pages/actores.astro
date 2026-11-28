@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ActorDirectory from '../components/ActorDirectory.svelte';
+import { loadActors } from '../lib/data';
+
+const actorsData = loadActors();
+---
+
+<BaseLayout title="Directorio de actores">
+  <ActorDirectory client:load actors={actorsData.actors} />
+</BaseLayout>

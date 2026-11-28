@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DocumentReader from '../../components/DocumentReader.svelte';
+import { loadActors, loadCorpus, loadVectorMeta } from '../../lib/data';
+
+export function getStaticPaths() {
+  const corpus = loadCorpus();
+  return corpus.documents.map((doc) => ({
+    params: { slug: doc.slug },
+    props: { doc },
+  }));
+}
+
+const { doc } = Astro.props;
+const corpus = loadCorpus();
+const actorsData = loadActors();
+const vectorMeta = loadVectorMeta();
+
+const docActors = actorsData.actors.filter((a) => a.doc_ids.includes(doc.doc_id));
+const relatedByChunk: Record<string, typeof vectorMeta.related[string]> = {};
+for (const c of doc.chunks) {
+  relatedByChunk[c.chunk_id] = vectorMeta.related[c.chunk_id] ?? [];
+}
+
+const idx = corpus.documents.findIndex((d) => d.doc_id === doc.doc_id);
+const prevDoc =
+  idx > 0 ? { slug: corpus.documents[idx - 1].slug, title: corpus.documents[idx - 1].curato_display } : null;
+const nextDoc =
+  idx < corpus.documents.length - 1
+    ? { slug: corpus.documents[idx + 1].slug, title: corpus.documents[idx + 1].curato_display }
+    : null;
+---
+
+<BaseLayout title={doc.title}>
+  <DocumentReader
+    client:load
+    doc={doc}
+    thematicTags={corpus.thematic_tags}
+    docActors={docActors}
+    relatedByChunk={relatedByChunk}
+    prevDoc={prevDoc}
+    nextDoc={nextDoc}
+  />
+</BaseLayout>

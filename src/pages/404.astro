@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Página no encontrada">
+  <section class="card" style="max-width: 640px; margin: 2rem auto;">
+    <h1>Documento o ruta no encontrada (404)</h1>
+    <p>
+      La página solicitada no existe en este archivo digital. Puedes volver al buscador del corpus o
+      explorar el itinerario de las visitas pastorales en el mapa.
+    </p>
+    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem;">
+      <a class="btn btn-primary" href="/">Ir al buscador</a>
+      <a class="btn" href="/mapa">Ver mapa e itinerario</a>
+    </div>
+  </section>
+</BaseLayout>

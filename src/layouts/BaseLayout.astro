@@ -1,0 +1,82 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Archivo digital e investigación histórica sobre las visitas pastorales del obispo Ortigosa en Oaxaca (1778–1784), AGI México 2588.',
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+
+const navItems = [
+  { href: '/', label: 'Buscador y corpus' },
+  { href: '/mapa', label: 'Mapa e itinerario' },
+  { href: '/actores', label: 'Directorio de actores' },
+  { href: '/acerca', label: 'Acerca de y fuentes' },
+];
+
+function isCurrent(href: string): boolean {
+  if (href === '/') return pathname === '/' || pathname.startsWith('/documento');
+  return pathname === href || pathname.startsWith(href + '/');
+}
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} | Visitas Pastorales de Oaxaca</title>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">
+          <span class="brand-title">Visitas Pastorales de Oaxaca (1778–1784)</span>
+          <span class="brand-subtitle">Obispado de Antequera · AGI, México, 2588 · Prototipo INAH</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          {navItems.map((item) => (
+            <a
+              href={item.href}
+              aria-current={isCurrent(item.href) ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal" tabindex="-1">
+      <div class="container">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Corpus Visitas Pastorales de Oaxaca</strong> — Transcripciones del equipo INAH bajo licencia
+          <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="noopener noreferrer" target="_blank">
+            CC BY-NC 4.0
+          </a>.
+        </div>
+        <div>
+          Gacetero histórico: <strong>HGIS de las Indias</strong> &amp; Navarro y Noriega (1963) ·
+          <a href="/acerca">Fuentes y metodología</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

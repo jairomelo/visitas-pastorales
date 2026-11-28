@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchWorkspace from '../components/SearchWorkspace.svelte';
+import { loadCorpus, loadQuestions } from '../lib/data';
+
+const corpus = loadCorpus();
+const questions = loadQuestions();
+---
+
+<BaseLayout title="Buscador y corpus">
+  <SearchWorkspace client:load corpus={corpus} questions={questions} />
+</BaseLayout>

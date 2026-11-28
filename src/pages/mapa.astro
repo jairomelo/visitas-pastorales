@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ItineraryMap from '../components/ItineraryMap.svelte';
+import { loadPlaces } from '../lib/data';
+
+const places = loadPlaces();
+---
+
+<BaseLayout title="Mapa e itinerario">
+  <ItineraryMap client:only="svelte" places={places} />
+</BaseLayout>

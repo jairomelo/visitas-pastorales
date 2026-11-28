@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { loadCorpus, loadPlaces } from '../lib/data';
+
+const corpus = loadCorpus();
+const places = loadPlaces();
+---
+
+<BaseLayout title="Acerca de y fuentes">
+  <article class="card about-doc">
+    <h1>Acerca del proyecto y criterios editoriales</h1>
+    <p>
+      Este prototipo digital reúne y articula <strong>{corpus.documents.length} documentos históricos</strong>
+      procedentes de las visitas pastorales celebradas por el obispo
+      <strong>Joseph Gregorio Alonso de Ortigosa</strong> en el obispado de Antequera (Oaxaca y sur de
+      Veracruz) entre 1778 y 1784, conservados en el <strong>Archivo General de Indias (AGI, México, 2588)</strong>.
+    </p>
+
+    <h2>Doble capa textual e integridad archivística</h2>
+    <p>
+      Cada documento ofrece un conmutador entre la <strong>Transcripción original</strong> (conservando
+      cortes de línea paleográficos, abreviaturas entre corchetes y variantes gráficas históricas) y una
+      <strong>Lectura normalizada</strong> orientada a la búsqueda semántica y a la legibilidad contemporánea,
+      sin resumir ni alterar los nombres propios, cifras o disposiciones eclesiásticas. Las notas modernas de
+      investigación (por ejemplo, comentarios lingüísticos en Acayucan o notas comparativas en Chinameca) se
+      mantienen aisladas de la prosa primaria del siglo XVIII.
+    </p>
+
+    <h2>Atribución de transcripciones y licencia</h2>
+    <p>
+      Todas las transcripciones se publican bajo licencia abierta
+      <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="noopener noreferrer">
+        Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)
+      </a>.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Documento</th>
+            <th>Año</th>
+            <th>Referencia de archivo</th>
+            <th>Atribución de transcripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          {corpus.documents.map((doc) => (
+            <tr>
+              <td><a href={`/documento/${doc.slug}`}>{doc.curato_display}</a></td>
+              <td>{doc.year}</td>
+              <td>{doc.archive_ref}</td>
+              <td>{doc.researcher}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Procedencia geohistórica y bibliografía</h2>
+    <p>
+      La georreferenciación de los <strong>{places.features.length} asentamientos</strong> (cabeceras de visita,
+      pueblos sujetos e informe) y sus jurisdicciones coloniales (<em>obispado, partido, intendencia</em>) se
+      apoya en dos fuentes de referencia:
+    </p>
+    <ul>
+      <li>
+        <strong>HGIS de las Indias / World Historical Gazetteer (dataset 14):</strong> identificadores y
+        coordenadas históricas verificadas cuando están disponibles en el gacetero.
+      </li>
+      <li>
+        <strong>Navarro y Noriega, Fernando (1963):</strong>
+        <em>Catálogo de los curatos y misiones de la Nueva España : seguido de la Memoria sobre la población del Reino de Nueva España (Primer tercio, siglo XIX)</em>.
+        México: Publicaciones del Instituto Mexicano de Investigaciones Histórico-Jurídicas (orig. impreso en Casa de Arizpe).
+      </li>
+    </ul>
+
+    <h2>Arquitectura de búsqueda híbrida</h2>
+    <p>
+      La búsqueda combina coincidencia léxica instantánea en navegador (<strong>MiniSearch</strong> enriquecido
+      con diccionario de equivalencias coloniales, como <em>préstamo ↔ réditos / fiado / censo</em>) con
+      similitud semántica multilingüe mediante <strong>@cf/baai/bge-m3</strong> en Cloudflare Workers AI y
+      fusión de rangos (<strong>Reciprocal Rank Fusion</strong>). Todas las citas de actores se verifican
+      programáticamente contra el texto original antes de publicarse.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .about-doc {
+    max-width: 920px;
+    margin: 0 auto;
+  }
+
+  .about-doc h2 {
+    margin-top: 1.5rem;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 1rem 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    border: 1px solid var(--border);
+    padding: 0.55rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: var(--bg-subtle);
+    font-weight: 700;
+  }
+</style>

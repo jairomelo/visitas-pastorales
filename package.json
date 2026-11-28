@@ -1,0 +1,26 @@
+{
+  "name": "visitas-pastorales-oaxaca",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "wrangler dev",
+    "deploy": "astro build && wrangler deploy",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "^7.0.5",
+    "astro": "^5.17.1",
+    "maplibre-gl": "^5.2.0",
+    "minisearch": "^7.1.1",
+    "svelte": "^5.25.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@cloudflare/workers-types": "^5.20261127.1",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.67.0"
+  }
+}
