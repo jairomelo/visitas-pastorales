@@ -2,3 +2,4 @@
 .DS_Store
 # skills files
 .agents/skills/*
+.kilo/*
