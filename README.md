@@ -1,6 +1,6 @@
 # Visitas Pastorales de Oaxaca (1778–1784)
 
-Archivo digital y buscador híbrido sobre las visitas pastorales del obispo **Joseph Gregorio Alonso de Ortigosa** en el obispado de Antequera (Oaxaca y sur de Veracruz), a partir de transcripciones del **Archivo General de Indias (`AGI, México, 2588`)**.
+Archivo digital y buscador sobre las visitas pastorales del obispo **Joseph Gregorio Alonso de Ortigosa** en el obispado de Antequera (Oaxaca y sur de Veracruz), a partir de transcripciones del **Archivo General de Indias (`AGI, México, 2588`)**.
 
 ## Características principales
 
@@ -73,4 +73,4 @@ npm run deploy
 
 - **Atribución de transcripciones:** gestionada en `sources/attribution.json` (con respaldo por nombre de archivo y etiqueta `"Transcripción pendiente de atribución"` cuando aún no está asignada).
 - **Licencia de las transcripciones y del corpus:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
-- **Referencia geohistórica:** HGIS de las Indias / World Historical Gazetteer y Fernando Navarro y Noriega (1963), *Catálogo de los curatos y misiones de la Nueva España* (`docs/references.bib`).
+- **Referencia:** HGIS de las Indias / World Historical Gazetteer y Fernando Navarro y Noriega (1963), *Catálogo de los curatos y misiones de la Nueva España* (`docs/references.bib`).

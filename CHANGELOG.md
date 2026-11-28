@@ -18,6 +18,6 @@ Todos los cambios notables de este proyecto se documentarán en este archivo sig
 - Extracción y verificación prosopográfica de 38 actores históricos y 58 citas textuales verificadas contra las transcripciones originales (`public/data/actors.json`).
 - Enriquecimiento geohistórico de `data/gazetteer/curatos.geojson` y `public/data/places.geojson` con 19 lugares (8 cabeceras, 10 pueblos sujetos y 1 informe) usando World Historical Gazetteer (`scripts/gazetteer_query.py`), HGIS de las Indias y Navarro y Noriega (1963).
 - Índice semántico cuantizado `int8` (`@cf/baai/bge-m3` en `public/data/vectors.bin` y `vector-meta.json`) y 10 preguntas analíticas de muestra (`public/data/questions.json`).
-- Aplicación estática en Astro + islas Svelte en español con buscador híbrido (`MiniSearch` + RRF y degradación léxica), lector documental por folio con copia de cita académica, mapa de itinerario accesible por teclado (MapLibre GL), directorio de actores y página de fuentes.
+- Aplicación estática en Astro + islas Svelte en español con buscador (`MiniSearch` + RRF y degradación léxica), lector documental por folio con copia de cita académica, mapa de itinerario accesible por teclado (MapLibre GL), directorio de actores y página de fuentes.
 - Worker de Cloudflare (`worker/index.ts`, `wrangler.jsonc`) con `POST /api/embed`, `GET /api/health` y servicio de activos estáticos desde `env.ASSETS`.
 - `README.md` con guía de configuración, pipeline y despliegue.

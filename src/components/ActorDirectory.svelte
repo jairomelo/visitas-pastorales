@@ -48,7 +48,7 @@
 <section class="card intro-card">
   <h1>Directorio prosopográfico de actores (1778–1784)</h1>
   <p class="lead">
-    <strong>{actors.length} personas históricas</strong> identificadas y deduplicadas en el corpus con
+    <strong>{actors.length} personas</strong> identificadas y deduplicadas en el corpus con
     unificación de variantes ortográficas (<em>Ortigosa / Ortigoza / Ortigaza</em>, <em>Mejía / Megía / Mexía</em>,
     <em>Enríquez / Enriqyez</em>, <em>Arrazate / Arrázate</em>, <em>Corzo / Corso</em>) y citas
     verificadas folio por folio.

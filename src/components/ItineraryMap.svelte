@@ -377,7 +377,7 @@
                   {sp.whg_id ?? sp.gazetteer_uri} ↗
                 </a>
               {:else}
-                <span>Sin URI asignada en WHG (coordenada histórica conservada)</span>
+                <span>Sin URI asignada en WHG (coordenada conservada)</span>
               {/if}
             </dd>
           </div>

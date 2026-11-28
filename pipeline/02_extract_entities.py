@@ -154,7 +154,7 @@ def unify_actors_with_verification_llm(mentions: list[dict[str, Any]]) -> list[d
 
     system_prompt = (
         "Eres un especialista en prosopografía novohispana (Oaxaca, siglo XVIII). "
-        "Unifica variantes ortográficas de una misma persona histórica (ej. Ortigosa/Ortigoza/Ortigaza, "
+        "Unifica variantes ortográficas de una misma persona (ej. Ortigosa/Ortigoza/Ortigaza, "
         "Mejía/Megía/Mexía, Enríquez/Enriqyez, Corzo/Corso, Arrazate/Arrázate, Antonio Carrión / Joseph Carrión / Antonio Joseph Carrión, "
         "Don Pedro Joseph Avendaño / Joseph Avendaño). "
         "Ten cuidado: el notario 'Manuel María Mejía/Mexía/Megía' es distinto del cura 'Fray Manuel Megía' y de 'Manuel Pío Megía'. "
