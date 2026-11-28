@@ -3,3 +3,12 @@
 # skills files
 .agents/skills/*
 .kilo/*
+# build & tooling
+dist/
+.astro/
+.wrangler/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.cache/
