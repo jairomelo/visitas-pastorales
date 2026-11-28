@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-96.583333, 17.006944]
+      },
+      "properties": {
+        "curato": "Tlacochahuaya",
+        "obispado": "Oaxaca",
+        "partido": "Oaxaca",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["San Jerónimo Tlacochahuaya"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170013/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-96.177778, 17.184722]
+      },
+      "properties": {
+        "curato": "Yalalag",
+        "obispado": "Oaxaca",
+        "partido": "",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["San Juan Yalalag", "San Juan Bautista Yalalag"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170745/" 
+      }
+    },
+    {
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [-95.603333, 16.399167]
+        },
+        "properties": {
+            "curato": "Tequisitlán",
+            "obispado": "Oaxaca",
+            "partido": "Tehuantepec",
+            "intendencia": "Oaxaca",
+            "alternate_names": ["Magdalena Tequisistlan"],
+            "gazetteer": "HGIS de las Indias",
+            "gazetteer_uri": ""
+        }
+    },
+    {
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [-95.665278, 16.025]
+        },
+        "properties": {
+            "curato": "Huamelula",
+            "obispado": "Oaxaca",
+            "partido": "Huatulco",
+            "intendencia": "Oaxaca",
+            "alternate_names": ["San Pedro Huamelula"],
+            "gazetteer": "HGIS de las Indias",
+            "gazetteer_uri": ""
+        }
+    }
+  ]
+}
