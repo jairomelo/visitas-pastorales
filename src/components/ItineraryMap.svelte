@@ -238,8 +238,7 @@
       <h1>Mapa e itinerario de la visita pastoral (1778–1784)</h1>
       <p class="lead">
         Recorrido del obispo Joseph Gregorio Alonso de Ortigosa por <strong>9 sedes</strong> y
-        <strong>10 pueblos sujetos</strong> en el obispado de Antequera (Oaxaca y sur de Veracruz),
-        con procedencia geohistórica de <strong>HGIS de las Indias</strong> y Fernando Navarro y Noriega (1963).
+        <strong>10 pueblos sujetos</strong> en el obispado de Antequera (Oaxaca y sur de Veracruz).
       </p>
     </div>
 
