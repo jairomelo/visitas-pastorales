@@ -122,7 +122,7 @@
       {/if}
 
       <div class="mentions-section">
-        <h3>Menciones verificadas</h3>
+        <h3>Menciones</h3>
         <ul class="mentions-list">
           {#each actor.mentions as m}
             <li>
