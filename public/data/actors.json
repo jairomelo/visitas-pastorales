@@ -1,0 +1,1311 @@
+{
+  "actors": [
+    {
+      "actor_id": "joseph-gregorio-alonso-de-ortigosa",
+      "canonical_name": "Joseph Gregorio Alonso de Ortigosa",
+      "variants": [
+        "Joseph Gregorio Alonso Ortigaza",
+        "Joseph Gregorio Alonso de Ortigosa",
+        "José Gregorio Alonso de Ortigosa",
+        "José Gregorio Alonso de Ortigoza",
+        "Ortigosa"
+      ],
+      "primary_role": "Obispo de Antequera (Oaxaca)",
+      "tipo_clero": "secular",
+      "grado_academico": "doctor",
+      "bio_note": "Mencionado en la documentación de visitas pastorales del obispado de Antequera (AGI, México, 2588).",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo",
+          "cita_textual": "El ilustrísimo señor don Joseph Gregorio Alonso de Ortigosa obispo de esta diócesis de Antequera Valle de Oaxaca"
+        },
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo de Antequera",
+          "cita_textual": "ilustrísimo señor don José Gregorio Alonso de Ortigosa, obispo de Antequera"
+        },
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y proemio (Resumen)",
+          "rol": "obispo",
+          "cita_textual": "ILUSTRÍSIMO SEÑOR DON JOSEPH GREGORIO ALONSO ORTIGAZA, OBISPO DE ANTEQUERA"
+        },
+        {
+          "doc_id": "chinameca-1779",
+          "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+          "curato": "Chinameca",
+          "year": 1779,
+          "chunk_id": "chinameca-1779-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y nómina de pueblos del curato",
+          "rol": "Obispo de Oaxaca",
+          "cita_textual": "Don Joseph Gregorio Alonso de Ortigosa, dignísimo Obispo de Oaxaca"
+        },
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c01",
+          "folio": "227r",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo de Antequera",
+          "cita_textual": "Il\\[us\\]t\\[risi\\]mo / S\\[eño\\]r D\\[o\\]n Joseph Gregorio Alonso de Ortigosa obispo de Antequera / valle de Oaxaca d"
+        },
+        {
+          "doc_id": "nexapa-1781",
+          "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "chunk_id": "nexapa-1781-c01",
+          "folio": "616r–616v",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo",
+          "cita_textual": "ilustrísimo señor don Joseph Gregorio Alonso de Ortigosa, obispo de Antequera"
+        },
+        {
+          "doc_id": "nexapa-1781",
+          "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "chunk_id": "nexapa-1781-c08",
+          "folio": "621r",
+          "section_title": "Certificación (10 de septiembre de 1783)",
+          "rol": "prelado",
+          "cita_textual": "señor doctor don Joseph Gregorio Alonso de Ortigosa"
+        },
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c01",
+          "folio": "623r–623v",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo de Antequera Oaxaca",
+          "cita_textual": "ilustrísimo señor don José Gregorio Alonso de Ortigoza obispo de Antequera Oaxaca"
+        },
+        {
+          "doc_id": "huamelula-1781",
+          "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "chunk_id": "huamelula-1781-c01",
+          "folio": "632r–633r",
+          "section_title": "Encabezado y proemio",
+          "rol": "obispo de Antequera",
+          "cita_textual": "ilustrísimo señor don José Gregorio Alonso de Ortigoza obispo de Antequera"
+        },
+        {
+          "doc_id": "tabaa-1784",
+          "doc_title": "Informe sobre el castigo de azotes en San Juan Tabaá, 1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "chunk_id": "tabaa-1784-c01",
+          "folio": "879r–880r",
+          "section_title": "Encabezado, exordio y causas de las costumbres",
+          "rol": "obispo",
+          "cita_textual": "Visita Pastoral obispo Ortigosa"
+        }
+      ],
+      "mention_count": 10,
+      "doc_ids": [
+        "acayucan-1779",
+        "chinameca-1779",
+        "guaxolotitlan-1780",
+        "huamelula-1781",
+        "nexapa-1781",
+        "tabaa-1784",
+        "tequisistlan-1781",
+        "tlacochahuaya-1778",
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "manuel-maria-mejia",
+      "canonical_name": "Manuel María Mejía",
+      "variants": [
+        "Manuel Maria Megia",
+        "Manuel Maria Mexia",
+        "Manuel María Mejía"
+      ],
+      "primary_role": "Prosecretario y notario de visita",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Mencionado en la documentación de visitas pastorales del obispado de Antequera (AGI, México, 2588).",
+      "mentions": [
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c07",
+          "folio": "278r–278v",
+          "section_title": "Providencia 6a",
+          "rol": "Notario de visita",
+          "cita_textual": "Manuel Maria Mexia Notario de visita"
+        },
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c08",
+          "folio": "278v",
+          "section_title": "Diligencia de publicación y certificación (1780–1783)",
+          "rol": "Notario de visita",
+          "cita_textual": "Manuel Maria Megia\n\nNot\\[ari\\]o de visita"
+        },
+        {
+          "doc_id": "nexapa-1781",
+          "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "chunk_id": "nexapa-1781-c07",
+          "folio": "620r–621r",
+          "section_title": "Cláusula final y publicación",
+          "rol": "pro secretario notario de visita",
+          "cita_textual": "ante mí Manuel María Mejía, pro secretario notario de visita"
+        },
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c10",
+          "folio": "631r–631v",
+          "section_title": "Providencia 9 (Libro de cordilleras y publicación)",
+          "rol": "prosecretario, Notario de visita",
+          "cita_textual": "ante mí Manuel María Mejía= prosecretario, Notario de visita"
+        },
+        {
+          "doc_id": "huamelula-1781",
+          "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "chunk_id": "huamelula-1781-c10",
+          "folio": "638r–639r",
+          "section_title": "Exhortación final, soldados y libro de cordilleras",
+          "rol": "pro secretario, notario de visita",
+          "cita_textual": "ante mi Manuel María Mejía Pro secretario, notario de visita"
+        }
+      ],
+      "mention_count": 5,
+      "doc_ids": [
+        "guaxolotitlan-1780",
+        "huamelula-1781",
+        "nexapa-1781",
+        "tequisistlan-1781"
+      ]
+    },
+    {
+      "actor_id": "bernardo-enriquez",
+      "canonical_name": "Bernardo Enríquez",
+      "variants": [
+        "Bernardo Enriquez",
+        "Bernardo Enríquez"
+      ],
+      "primary_role": "Provisor, secretario y notario de visita",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Mencionado en la documentación de visitas pastorales del obispado de Antequera (AGI, México, 2588).",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c17",
+          "folio": "s/f",
+          "section_title": "Exhortación final y publicación",
+          "rol": "provisor secretario notario de visita",
+          "cita_textual": "Bernardo Enriquez provisor secretario notario de visita"
+        },
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c10",
+          "folio": "s/f",
+          "section_title": "Exhortación final y publicación",
+          "rol": "Provisor secretario",
+          "cita_textual": "ante mi Bernardo Enriquez Provisor secretario"
+        },
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c13",
+          "folio": "s/f",
+          "section_title": "Providencia 12",
+          "rol": "Pro-secretario",
+          "cita_textual": "Bernardo Enríquez (Rúbrica), Pro - secretario"
+        }
+      ],
+      "mention_count": 3,
+      "doc_ids": [
+        "acayucan-1779",
+        "tlacochahuaya-1778",
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "agustin-antonio-arrazate",
+      "canonical_name": "Agustín Antonio de Arrazate",
+      "variants": [
+        "Agustín Antonio Arrazate",
+        "Agustín Antonio de Arrazate"
+      ],
+      "primary_role": "Cura beneficiado y juez eclesiástico de Huamelula",
+      "tipo_clero": "secular",
+      "grado_academico": "bachiller",
+      "bio_note": "Mencionado en la documentación de visitas pastorales del obispado de Antequera (AGI, México, 2588).",
+      "mentions": [
+        {
+          "doc_id": "huamelula-1781",
+          "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "chunk_id": "huamelula-1781-c03",
+          "folio": "634r–635r",
+          "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+          "rol": "padre cura",
+          "cita_textual": "el padre cura actual, don Agustín Antonio Arrazate"
+        },
+        {
+          "doc_id": "huamelula-1781",
+          "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "chunk_id": "huamelula-1781-c11",
+          "folio": "639r",
+          "section_title": "Diligencia de publicación y certificación (1781–1783)",
+          "rol": "cura beneficiado y juez eclesiástico",
+          "cita_textual": "el padre cura de esta doctrina bachiller don Agustín, Antonio de Arrazate"
+        }
+      ],
+      "mention_count": 2,
+      "doc_ids": [
+        "huamelula-1781"
+      ]
+    },
+    {
+      "actor_id": "antonio-joseph-carrion",
+      "canonical_name": "Antonio Joseph Carrión",
+      "variants": [
+        "Antonio Carrión",
+        "Joseph Carrión"
+      ],
+      "primary_role": "mayordomo",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Mayordomo de cofradía en la parroquia de Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "mayordomo",
+          "cita_textual": "don Antonio Carrión, mayordomo de esta cofradía"
+        },
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "mayordomo",
+          "cita_textual": "don Joseph Carrión como mayordomo"
+        }
+      ],
+      "mention_count": 2,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "francisco-maria-de-la-sierra",
+      "canonical_name": "Francisco María de la Sierra",
+      "variants": [
+        "Francisco María de la Sierra"
+      ],
+      "primary_role": "cura",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Cura del beneficio de Nexapa.",
+      "mentions": [
+        {
+          "doc_id": "nexapa-1781",
+          "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "chunk_id": "nexapa-1781-c01",
+          "folio": "616r–616v",
+          "section_title": "Encabezado y proemio",
+          "rol": "cura",
+          "cita_textual": "padre cura actual don Francisco María de la Sierra"
+        },
+        {
+          "doc_id": "nexapa-1781",
+          "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "chunk_id": "nexapa-1781-c08",
+          "folio": "621r",
+          "section_title": "Certificación (10 de septiembre de 1783)",
+          "rol": "cura",
+          "cita_textual": "Firma Francisco María de la Sierra"
+        }
+      ],
+      "mention_count": 2,
+      "doc_ids": [
+        "nexapa-1781"
+      ]
+    },
+    {
+      "actor_id": "juan-francisco-corzo-prieto",
+      "canonical_name": "Juan Francisco Corzo Prieto",
+      "variants": [
+        "Juan Francisco Corso Prieto",
+        "Juan Francisco Corzo Prieto"
+      ],
+      "primary_role": "Cura del curato de Tequisistlán",
+      "tipo_clero": "secular",
+      "grado_academico": "bachiller",
+      "bio_note": "Mencionado en la documentación de visitas pastorales del obispado de Antequera (AGI, México, 2588).",
+      "mentions": [
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c01",
+          "folio": "623r–623v",
+          "section_title": "Encabezado y proemio",
+          "rol": "cura",
+          "cita_textual": "cura el bachiller don Juan Francisco Corzo Prieto"
+        },
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c11",
+          "folio": "631v",
+          "section_title": "Diligencia de publicación y certificación (1781–1783)",
+          "rol": "padre cura",
+          "cita_textual": "entregue a dicho padre cura, don Juan Francisco Corso Prieto"
+        }
+      ],
+      "mention_count": 2,
+      "doc_ids": [
+        "tequisistlan-1781"
+      ]
+    },
+    {
+      "actor_id": "manuel-mejia",
+      "canonical_name": "Manuel Mejía",
+      "variants": [
+        "Manuel Megia"
+      ],
+      "primary_role": "cura",
+      "tipo_clero": "regular",
+      "grado_academico": null,
+      "bio_note": "Religioso cura en Guaxolotitlán.",
+      "mentions": [
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c01",
+          "folio": "227r",
+          "section_title": "Encabezado y proemio",
+          "rol": "cura",
+          "cita_textual": "Fr\\[ay\\] Man\\[uel\\] Megia"
+        },
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c08",
+          "folio": "278v",
+          "section_title": "Diligencia de publicación y certificación (1780–1783)",
+          "rol": "cura",
+          "cita_textual": "P\\[adr\\]e cura don Man\\[ue\\]l / Megia"
+        }
+      ],
+      "mention_count": 2,
+      "doc_ids": [
+        "guaxolotitlan-1780"
+      ]
+    },
+    {
+      "actor_id": "agustin-morales",
+      "canonical_name": "Agustín Morales",
+      "variants": [
+        "Augustin Morales"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor registrado en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "restaban Augustin Morales"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "andres-santos",
+      "canonical_name": "Andrés Santos",
+      "variants": [
+        "Andrés Santos"
+      ],
+      "primary_role": "encargado de limosnas",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Encargado de limosnas en Huamelula.",
+      "mentions": [
+        {
+          "doc_id": "huamelula-1781",
+          "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "chunk_id": "huamelula-1781-c06",
+          "folio": "635v–637r",
+          "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+          "rol": "encargado de limosnas",
+          "cita_textual": "encomendada a Andrés Santos indio del pueblo"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "huamelula-1781"
+      ]
+    },
+    {
+      "actor_id": "antonio-alvarez",
+      "canonical_name": "Antonio Álvarez",
+      "variants": [
+        "Antonio Álvarez"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "Antonio Álvarez"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "bernardo-sanchez",
+      "canonical_name": "Bernardo Sánchez",
+      "variants": [
+        "Bernardo Sánchez"
+      ],
+      "primary_role": "padre cura interino",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Cura interino del curato de Tlacochahuaya.",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y proemio",
+          "rol": "padre cura interino",
+          "cita_textual": "el padre cura interino actual Fray Bernardo Sánchez"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tlacochahuaya-1778"
+      ]
+    },
+    {
+      "actor_id": "cristobal-de-lara",
+      "canonical_name": "Cristóbal de Lara",
+      "variants": [
+        "Cristóbal de Lara"
+      ],
+      "primary_role": "albacea",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Albacea testamentario en Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "albacea",
+          "cita_textual": "Cristóbal de Lara, como albacea"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "domingo-lopez",
+      "canonical_name": "Domingo López",
+      "variants": [
+        "Domingo López"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Deudor registrado en Tequisistlán.",
+      "mentions": [
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c07",
+          "folio": "629r–629v",
+          "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+          "rol": "deudor",
+          "cita_textual": "5 pesos qué debe Domingo López"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tequisistlan-1781"
+      ]
+    },
+    {
+      "actor_id": "eugenio-joseph-dominguez",
+      "canonical_name": "Eugenio Joseph Domínguez",
+      "variants": [
+        "Eugenio Joseph Domínguez"
+      ],
+      "primary_role": "testador",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Testador registrado en Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "testador",
+          "cita_textual": "Eugenio Joseph Domínguez"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "francisco-baltazar",
+      "canonical_name": "Francisco Baltazar",
+      "variants": [
+        "Francisco Baltazar"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "Francisco Baltazar"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "francisco-martin-de-salas",
+      "canonical_name": "Francisco Martín de Salas",
+      "variants": [
+        "Francisco Martín de Salas"
+      ],
+      "primary_role": "alcalde mayor",
+      "tipo_clero": "autoridad_civil",
+      "grado_academico": null,
+      "bio_note": "Alcalde mayor de Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "alcalde mayor",
+          "cita_textual": "don Francisco Martín de Salas, alcalde mayor"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "francisco-ortiz",
+      "canonical_name": "Francisco Ortiz",
+      "variants": [
+        "Francisco Ortiz"
+      ],
+      "primary_role": "cura coadjutor",
+      "tipo_clero": "secular",
+      "grado_academico": "bachiller",
+      "bio_note": "Cura coadjutor en Chinameca.",
+      "mentions": [
+        {
+          "doc_id": "chinameca-1779",
+          "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+          "curato": "Chinameca",
+          "year": 1779,
+          "chunk_id": "chinameca-1779-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y nómina de pueblos del curato",
+          "rol": "cura coadjutor",
+          "cita_textual": "El cura bachiller don Francisco Ortiz cura coadjutor"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "chinameca-1779"
+      ]
+    },
+    {
+      "actor_id": "joaquin-espiridion-mazcalayn-y-castellanos",
+      "canonical_name": "Joaquín Espiridión Mazcalayn y Castellanos",
+      "variants": [
+        "Joaquin Espiridion Mazcalayn y Castellanos"
+      ],
+      "primary_role": "cura de Latani",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Cura del pueblo de Latani.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c12",
+          "folio": "s/f",
+          "section_title": "Certificación de copia (1783)",
+          "rol": "cura de Latani",
+          "cita_textual": "Joaquin Espiridion Mazcalayn y Castellanos"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "joseph-borro",
+      "canonical_name": "Joseph Borro",
+      "variants": [
+        "Joseph Borro"
+      ],
+      "primary_role": "depositario",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Depositario de fondos en Chinameca.",
+      "mentions": [
+        {
+          "doc_id": "chinameca-1779",
+          "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+          "curato": "Chinameca",
+          "year": 1779,
+          "chunk_id": "chinameca-1779-c07",
+          "folio": "s/f",
+          "section_title": "Cofradía de Ntra. Sra. de la Concepción (La Gachupina), Chinameca",
+          "rol": "depositario",
+          "cita_textual": "don Joseph Borro"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "chinameca-1779"
+      ]
+    },
+    {
+      "actor_id": "joseph-domingo-cortabarria-y-aguero",
+      "canonical_name": "Joseph Domingo Cortabarría y Agüero",
+      "variants": [
+        "Joseph Domingo Cortabarria y agüero"
+      ],
+      "primary_role": "desconocido",
+      "tipo_clero": "desconocido",
+      "grado_academico": null,
+      "bio_note": "Mencionado en autos de visita en Tlacochahuaya.",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c18",
+          "folio": "s/f",
+          "section_title": "Certificación de copia (1783)",
+          "rol": "desconocido",
+          "cita_textual": "Joseph Domingo Cortabarria y agüero"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tlacochahuaya-1778"
+      ]
+    },
+    {
+      "actor_id": "joseph-isidoro-arizaga-y-colmenares",
+      "canonical_name": "Joseph Isidoro Arízaga y Colmenares",
+      "variants": [
+        "Joseph Isidoro Arizaga y Colmenares"
+      ],
+      "primary_role": "cura interino",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Cura interino de la parroquia de Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c01",
+          "folio": "s/f",
+          "section_title": "Encabezado y proemio (Resumen)",
+          "rol": "cura interino",
+          "cita_textual": "cura interino don Joseph Isidoro Arizaga y Colmenares"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "joseph-quintero",
+      "canonical_name": "Joseph Quintero",
+      "variants": [
+        "Joseph Quintero"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Deudor en la jurisdicción de Chinameca.",
+      "mentions": [
+        {
+          "doc_id": "chinameca-1779",
+          "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+          "curato": "Chinameca",
+          "year": 1779,
+          "chunk_id": "chinameca-1779-c07",
+          "folio": "s/f",
+          "section_title": "Cofradía de Ntra. Sra. de la Concepción (La Gachupina), Chinameca",
+          "rol": "deudor",
+          "cita_textual": "don Joseph Quintero"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "chinameca-1779"
+      ]
+    },
+    {
+      "actor_id": "jose-luis-de-sarria-y-manzanares",
+      "canonical_name": "José Luis de Sarría y Manzanares",
+      "variants": [
+        "José Luis de Sarría y Manzanares"
+      ],
+      "primary_role": "justicia mayor",
+      "tipo_clero": "autoridad_civil",
+      "grado_academico": null,
+      "bio_note": "Justicia mayor de Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "justicia mayor",
+          "cita_textual": "don José Luis de Sarría y Manzanares, justicia mayor de este pueblo"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "jose-mariano-vasquez-pinon",
+      "canonical_name": "José Mariano Vásquez Piñón",
+      "variants": [
+        "José Mariano Vásquez Piñón"
+      ],
+      "primary_role": "vicario teniente de cura",
+      "tipo_clero": "secular",
+      "grado_academico": "Bachiller",
+      "bio_note": "Vicario teniente de cura en Tequisistlán.",
+      "mentions": [
+        {
+          "doc_id": "tequisistlan-1781",
+          "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "chunk_id": "tequisistlan-1781-c11",
+          "folio": "631v",
+          "section_title": "Diligencia de publicación y certificación (1781–1783)",
+          "rol": "vicario teniente de cura",
+          "cita_textual": "Yo Él Bachiller don José Mariano Vásquez Piñón, clérigo presbítero, domiciliario del obispado de Oaxaca y actual vicario teniente de cura"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tequisistlan-1781"
+      ]
+    },
+    {
+      "actor_id": "jose-morales",
+      "canonical_name": "José Morales",
+      "variants": [
+        "José Morales"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "José Morales"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "juan-antonio-fabian",
+      "canonical_name": "Juan Antonio Fabián",
+      "variants": [
+        "Juan Antonio Fabian"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor registrado en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "Juan Antonio Fabian"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "juan-geronimo",
+      "canonical_name": "Juan Gerónimo",
+      "variants": [
+        "Juan Gerónimo"
+      ],
+      "primary_role": "deudor",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Indígena natural deudor en Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c11",
+          "folio": "s/f",
+          "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+          "rol": "deudor/natural",
+          "cita_textual": "Juan Gerónimo"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "manuel-antonio",
+      "canonical_name": "Manuel Antonio",
+      "variants": [
+        "Manuel Antonio"
+      ],
+      "primary_role": "teniente de cura",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Teniente de cura en Tlacochahuaya.",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c18",
+          "folio": "s/f",
+          "section_title": "Certificación de copia (1783)",
+          "rol": "teniente de cura",
+          "cita_textual": "Don Manuel Antonio"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tlacochahuaya-1778"
+      ]
+    },
+    {
+      "actor_id": "manuel-pio-mejia",
+      "canonical_name": "Manuel Pío Mejía",
+      "variants": [
+        "Manuel Pio Megia"
+      ],
+      "primary_role": "teniente general",
+      "tipo_clero": "autoridad_civil",
+      "grado_academico": null,
+      "bio_note": "Teniente general civil en Guaxolotitlán.",
+      "mentions": [
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c08",
+          "folio": "278v",
+          "section_title": "Diligencia de publicación y certificación (1780–1783)",
+          "rol": "theniente general",
+          "cita_textual": "D\\[on\\] Man\\[ue\\]l Pio Megia, el then\\[ien\\]te g\\[ene\\]ral de esta jurisdicion"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "guaxolotitlan-1780"
+      ]
+    },
+    {
+      "actor_id": "manuel-de-lara",
+      "canonical_name": "Manuel de Lara",
+      "variants": [
+        "Manuel de Lara"
+      ],
+      "primary_role": "mayordomo",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Mayordomo en Chinameca.",
+      "mentions": [
+        {
+          "doc_id": "chinameca-1779",
+          "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+          "curato": "Chinameca",
+          "year": 1779,
+          "chunk_id": "chinameca-1779-c07",
+          "folio": "s/f",
+          "section_title": "Cofradía de Ntra. Sra. de la Concepción (La Gachupina), Chinameca",
+          "rol": "Mayordomo",
+          "cita_textual": "Mayordomo actual Manuel de Lara"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "chinameca-1779"
+      ]
+    },
+    {
+      "actor_id": "mariano-agama",
+      "canonical_name": "Mariano Agama",
+      "variants": [
+        "Mariano Agama"
+      ],
+      "primary_role": "desconocido",
+      "tipo_clero": "desconocido",
+      "grado_academico": null,
+      "bio_note": "Individuo documentado en Guaxolotitlán.",
+      "mentions": [
+        {
+          "doc_id": "guaxolotitlan-1780",
+          "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "chunk_id": "guaxolotitlan-1780-c08",
+          "folio": "278v",
+          "section_title": "Diligencia de publicación y certificación (1780–1783)",
+          "rol": "desconocido",
+          "cita_textual": "Mariano Agama"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "guaxolotitlan-1780"
+      ]
+    },
+    {
+      "actor_id": "mariano-gonzalez",
+      "canonical_name": "Mariano González",
+      "variants": [
+        "Mariano González"
+      ],
+      "primary_role": "teniente de cura",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Teniente de cura en Tlacochahuaya.",
+      "mentions": [
+        {
+          "doc_id": "tlacochahuaya-1778",
+          "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "chunk_id": "tlacochahuaya-1778-c18",
+          "folio": "s/f",
+          "section_title": "Certificación de copia (1783)",
+          "rol": "teniente de cura",
+          "cita_textual": "Don Mariano González"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tlacochahuaya-1778"
+      ]
+    },
+    {
+      "actor_id": "mariano-de-piza",
+      "canonical_name": "Mariano de Piza",
+      "variants": [
+        "Mariano de Piza"
+      ],
+      "primary_role": "padre cura",
+      "tipo_clero": "secular",
+      "grado_academico": "licenciado",
+      "bio_note": "Padre cura del beneficio de Yalalag.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c10",
+          "folio": "s/f",
+          "section_title": "Exhortación final y publicación",
+          "rol": "padre cura",
+          "cita_textual": "padre cura licenciado don Mariano de Piza"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    },
+    {
+      "actor_id": "maria-marciana-de-palma",
+      "canonical_name": "María Marciana de Palma",
+      "variants": [
+        "María Marciana de Palma"
+      ],
+      "primary_role": "testadora",
+      "tipo_clero": "laico",
+      "grado_academico": null,
+      "bio_note": "Testadora en Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "testadora",
+          "cita_textual": "doña María Marciana de Palma"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "miguel-de-lara",
+      "canonical_name": "Miguel de Lara",
+      "variants": [
+        "Miguel de Lara"
+      ],
+      "primary_role": "capitán",
+      "tipo_clero": "autoridad_civil",
+      "grado_academico": null,
+      "bio_note": "Capitán miliciano de Acayucan.",
+      "mentions": [
+        {
+          "doc_id": "acayucan-1779",
+          "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "chunk_id": "acayucan-1779-c14",
+          "folio": "s/f",
+          "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+          "rol": "capitán",
+          "cita_textual": "capitán Miguel de Lara"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "acayucan-1779"
+      ]
+    },
+    {
+      "actor_id": "pedro-joseph-avendano",
+      "canonical_name": "Pedro Joseph Avendaño",
+      "variants": [
+        "Don Pedro Joseph Avendaño"
+      ],
+      "primary_role": "cura",
+      "tipo_clero": "secular",
+      "grado_academico": null,
+      "bio_note": "Cura párroco del beneficio de Tabaa.",
+      "mentions": [
+        {
+          "doc_id": "tabaa-1784",
+          "doc_title": "Informe sobre el castigo de azotes en San Juan Tabaá, 1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "chunk_id": "tabaa-1784-c01",
+          "folio": "879r–880r",
+          "section_title": "Encabezado, exordio y causas de las costumbres",
+          "rol": "cura",
+          "cita_textual": "Don Pedro Joseph Avendaño, cura Tabaa"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "tabaa-1784"
+      ]
+    },
+    {
+      "actor_id": "angel-maldonado",
+      "canonical_name": "Ángel Maldonado",
+      "variants": [
+        "F. Ángel Maldonado"
+      ],
+      "primary_role": "obispo",
+      "tipo_clero": "regular",
+      "grado_academico": null,
+      "bio_note": "Obispo cisterciense de Antequera de Oaxaca.",
+      "mentions": [
+        {
+          "doc_id": "yalalag-1778",
+          "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "chunk_id": "yalalag-1778-c06",
+          "folio": "s/f",
+          "section_title": "Providencia 5",
+          "rol": "obispo",
+          "cita_textual": "arancel del ilustrísimo señor don F. Ángel Maldonado"
+        }
+      ],
+      "mention_count": 1,
+      "doc_ids": [
+        "yalalag-1778"
+      ]
+    }
+  ]
+}

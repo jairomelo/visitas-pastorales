@@ -1,0 +1,5539 @@
+{
+  "model": "@cf/baai/bge-m3",
+  "dims": 1024,
+  "count": 97,
+  "quantization": "int8-per-vector",
+  "chunks": [
+    {
+      "chunk_id": "tlacochahuaya-1778-c01",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00201419
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c02",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00198358
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c03",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00191421
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c04",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00191069
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c05",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00211434
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c06",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00195417
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c07",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00189068
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c08",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00184809
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c09",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00197292
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c10",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00178741
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c11",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00199389
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c12",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00186448
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c13",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00193048
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c14",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00172708
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c15",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00203422
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c16",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00198264
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c17",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00218701
+    },
+    {
+      "chunk_id": "tlacochahuaya-1778-c18",
+      "doc_id": "tlacochahuaya-1778",
+      "scale": 0.00201501
+    },
+    {
+      "chunk_id": "yalalag-1778-c01",
+      "doc_id": "yalalag-1778",
+      "scale": 0.0019881
+    },
+    {
+      "chunk_id": "yalalag-1778-c02",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00182746
+    },
+    {
+      "chunk_id": "yalalag-1778-c03",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00194626
+    },
+    {
+      "chunk_id": "yalalag-1778-c04",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00213437
+    },
+    {
+      "chunk_id": "yalalag-1778-c05",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00209902
+    },
+    {
+      "chunk_id": "yalalag-1778-c06",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00182871
+    },
+    {
+      "chunk_id": "yalalag-1778-c07",
+      "doc_id": "yalalag-1778",
+      "scale": 0.0018371
+    },
+    {
+      "chunk_id": "yalalag-1778-c08",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00203781
+    },
+    {
+      "chunk_id": "yalalag-1778-c09",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00196233
+    },
+    {
+      "chunk_id": "yalalag-1778-c10",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00221597
+    },
+    {
+      "chunk_id": "yalalag-1778-c11",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00215838
+    },
+    {
+      "chunk_id": "yalalag-1778-c12",
+      "doc_id": "yalalag-1778",
+      "scale": 0.00199924
+    },
+    {
+      "chunk_id": "acayucan-1779-c01",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00216017
+    },
+    {
+      "chunk_id": "acayucan-1779-c02",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00197802
+    },
+    {
+      "chunk_id": "acayucan-1779-c03",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00210676
+    },
+    {
+      "chunk_id": "acayucan-1779-c04",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00189526
+    },
+    {
+      "chunk_id": "acayucan-1779-c05",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00190858
+    },
+    {
+      "chunk_id": "acayucan-1779-c06",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00208949
+    },
+    {
+      "chunk_id": "acayucan-1779-c07",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00195148
+    },
+    {
+      "chunk_id": "acayucan-1779-c08",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00189595
+    },
+    {
+      "chunk_id": "acayucan-1779-c09",
+      "doc_id": "acayucan-1779",
+      "scale": 0.0020691
+    },
+    {
+      "chunk_id": "acayucan-1779-c10",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00191226
+    },
+    {
+      "chunk_id": "acayucan-1779-c11",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00219122
+    },
+    {
+      "chunk_id": "acayucan-1779-c12",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00200632
+    },
+    {
+      "chunk_id": "acayucan-1779-c13",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00209939
+    },
+    {
+      "chunk_id": "acayucan-1779-c14",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00205473
+    },
+    {
+      "chunk_id": "acayucan-1779-c15",
+      "doc_id": "acayucan-1779",
+      "scale": 0.00214563
+    },
+    {
+      "chunk_id": "chinameca-1779-c01",
+      "doc_id": "chinameca-1779",
+      "scale": 0.0022745
+    },
+    {
+      "chunk_id": "chinameca-1779-c02",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00214716
+    },
+    {
+      "chunk_id": "chinameca-1779-c03",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00206705
+    },
+    {
+      "chunk_id": "chinameca-1779-c04",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00188479
+    },
+    {
+      "chunk_id": "chinameca-1779-c05",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00183711
+    },
+    {
+      "chunk_id": "chinameca-1779-c06",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00196034
+    },
+    {
+      "chunk_id": "chinameca-1779-c07",
+      "doc_id": "chinameca-1779",
+      "scale": 0.00190039
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c01",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.00199331
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c02",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.00195792
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c03",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.00192334
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c04",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.00200259
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c05",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.0020146
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c06",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.0019706
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c07",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.00216977
+    },
+    {
+      "chunk_id": "guaxolotitlan-1780-c08",
+      "doc_id": "guaxolotitlan-1780",
+      "scale": 0.0019778
+    },
+    {
+      "chunk_id": "nexapa-1781-c01",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00187134
+    },
+    {
+      "chunk_id": "nexapa-1781-c02",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00205081
+    },
+    {
+      "chunk_id": "nexapa-1781-c03",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00205362
+    },
+    {
+      "chunk_id": "nexapa-1781-c04",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00204561
+    },
+    {
+      "chunk_id": "nexapa-1781-c05",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00212051
+    },
+    {
+      "chunk_id": "nexapa-1781-c06",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00193052
+    },
+    {
+      "chunk_id": "nexapa-1781-c07",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00222164
+    },
+    {
+      "chunk_id": "nexapa-1781-c08",
+      "doc_id": "nexapa-1781",
+      "scale": 0.00208788
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c01",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00203527
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c02",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00203537
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c03",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00208941
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c04",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00190653
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c05",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.0020932
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c06",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00221477
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c07",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00202862
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c08",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00184697
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c09",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00191068
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c10",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.00182592
+    },
+    {
+      "chunk_id": "tequisistlan-1781-c11",
+      "doc_id": "tequisistlan-1781",
+      "scale": 0.0021383
+    },
+    {
+      "chunk_id": "huamelula-1781-c01",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00189774
+    },
+    {
+      "chunk_id": "huamelula-1781-c02",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00229863
+    },
+    {
+      "chunk_id": "huamelula-1781-c03",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00223704
+    },
+    {
+      "chunk_id": "huamelula-1781-c04",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00215758
+    },
+    {
+      "chunk_id": "huamelula-1781-c05",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00206872
+    },
+    {
+      "chunk_id": "huamelula-1781-c06",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00222067
+    },
+    {
+      "chunk_id": "huamelula-1781-c07",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00192978
+    },
+    {
+      "chunk_id": "huamelula-1781-c08",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00197285
+    },
+    {
+      "chunk_id": "huamelula-1781-c09",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00212853
+    },
+    {
+      "chunk_id": "huamelula-1781-c10",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00222575
+    },
+    {
+      "chunk_id": "huamelula-1781-c11",
+      "doc_id": "huamelula-1781",
+      "scale": 0.00216027
+    },
+    {
+      "chunk_id": "tabaa-1784-c01",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00203731
+    },
+    {
+      "chunk_id": "tabaa-1784-c02",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00204296
+    },
+    {
+      "chunk_id": "tabaa-1784-c03",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00194285
+    },
+    {
+      "chunk_id": "tabaa-1784-c04",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00169186
+    },
+    {
+      "chunk_id": "tabaa-1784-c05",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00202404
+    },
+    {
+      "chunk_id": "tabaa-1784-c06",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00193633
+    },
+    {
+      "chunk_id": "tabaa-1784-c07",
+      "doc_id": "tabaa-1784",
+      "scale": 0.00196316
+    }
+  ],
+  "related": {
+    "tlacochahuaya-1778-c01": [
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7359
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.7247
+      },
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7015
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.701
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.6887
+      }
+    ],
+    "tlacochahuaya-1778-c02": [
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7585
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7417
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7161
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7023
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.6971
+      }
+    ],
+    "tlacochahuaya-1778-c03": [
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.7415
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7387
+      },
+      {
+        "chunk_id": "acayucan-1779-c04",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.7277
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6829
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.6709
+      }
+    ],
+    "tlacochahuaya-1778-c04": [
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.6695
+      },
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6577
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.6415
+      },
+      {
+        "chunk_id": "yalalag-1778-c02",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6409
+      },
+      {
+        "chunk_id": "acayucan-1779-c04",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.632
+      }
+    ],
+    "tlacochahuaya-1778-c05": [
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.8152
+      },
+      {
+        "chunk_id": "yalalag-1778-c05",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7901
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c04",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 3a",
+        "folio_label": "277v",
+        "score": 0.7715
+      },
+      {
+        "chunk_id": "acayucan-1779-c06",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.7583
+      },
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.6993
+      }
+    ],
+    "tlacochahuaya-1778-c06": [
+      {
+        "chunk_id": "yalalag-1778-c06",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.7346
+      },
+      {
+        "chunk_id": "acayucan-1779-c10",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.7132
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.6533
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.6466
+      },
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.6429
+      }
+    ],
+    "tlacochahuaya-1778-c07": [
+      {
+        "chunk_id": "acayucan-1779-c04",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.6915
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.687
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6864
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6713
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c07",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+        "folio_label": "629r–629v",
+        "score": 0.6706
+      }
+    ],
+    "tlacochahuaya-1778-c08": [
+      {
+        "chunk_id": "acayucan-1779-c08",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.729
+      },
+      {
+        "chunk_id": "nexapa-1781-c06",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 5",
+        "folio_label": "620r",
+        "score": 0.7265
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.715
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7114
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.7108
+      }
+    ],
+    "tlacochahuaya-1778-c09": [
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.7921
+      },
+      {
+        "chunk_id": "huamelula-1781-c05",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Matrimonios, servicio del novio y gastos)",
+        "folio_label": "635v",
+        "score": 0.7801
+      },
+      {
+        "chunk_id": "acayucan-1779-c07",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.7175
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.6669
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6639
+      }
+    ],
+    "tlacochahuaya-1778-c10": [
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.8385
+      },
+      {
+        "chunk_id": "yalalag-1778-c02",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.8153
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.7267
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.6597
+      },
+      {
+        "chunk_id": "acayucan-1779-c06",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.6544
+      }
+    ],
+    "tlacochahuaya-1778-c11": [
+      {
+        "chunk_id": "acayucan-1779-c10",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.6968
+      },
+      {
+        "chunk_id": "huamelula-1781-c07",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Exención de alcabala)",
+        "folio_label": "637r–637v",
+        "score": 0.6898
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.6797
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.6689
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.6646
+      }
+    ],
+    "tlacochahuaya-1778-c12": [
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.7057
+      },
+      {
+        "chunk_id": "acayucan-1779-c04",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.7041
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.6852
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c02",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Iglesia, cálices, llaves e imágenes)",
+        "folio_label": "623v–624v",
+        "score": 0.6188
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6164
+      }
+    ],
+    "tlacochahuaya-1778-c13": [
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.7064
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6907
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.6901
+      },
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.688
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.6864
+      }
+    ],
+    "tlacochahuaya-1778-c14": [
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.7235
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.6655
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6554
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.6515
+      },
+      {
+        "chunk_id": "yalalag-1778-c09",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.6501
+      }
+    ],
+    "tlacochahuaya-1778-c15": [
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.7011
+      },
+      {
+        "chunk_id": "chinameca-1779-c02",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Cofradía del Santísimo Sacramento de Chinameca",
+        "folio_label": "s/f",
+        "score": 0.69
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6848
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.67
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6608
+      }
+    ],
+    "tlacochahuaya-1778-c16": [
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6601
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6485
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6394
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6389
+      },
+      {
+        "chunk_id": "nexapa-1781-c04",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 3",
+        "folio_label": "618v–619r",
+        "score": 0.6372
+      }
+    ],
+    "tlacochahuaya-1778-c17": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.752
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7446
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7311
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7244
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.7126
+      }
+    ],
+    "tlacochahuaya-1778-c18": [
+      {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.7391
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.7122
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.7053
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6712
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6698
+      }
+    ],
+    "yalalag-1778-c01": [
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.7626
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.7602
+      },
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7567
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7371
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.7282
+      }
+    ],
+    "yalalag-1778-c02": [
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.8406
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c10",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.8153
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.773
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6966
+      },
+      {
+        "chunk_id": "nexapa-1781-c03",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 2",
+        "folio_label": "617v–618v",
+        "score": 0.6816
+      }
+    ],
+    "yalalag-1778-c03": [
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.6928
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.6883
+      },
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6699
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c02",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Iglesia, cálices, llaves e imágenes)",
+        "folio_label": "623v–624v",
+        "score": 0.658
+      },
+      {
+        "chunk_id": "nexapa-1781-c03",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 2",
+        "folio_label": "617v–618v",
+        "score": 0.654
+      }
+    ],
+    "yalalag-1778-c04": [
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.7517
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7451
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.738
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.731
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7154
+      }
+    ],
+    "yalalag-1778-c05": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7901
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c04",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 3a",
+        "folio_label": "277v",
+        "score": 0.7689
+      },
+      {
+        "chunk_id": "acayucan-1779-c06",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.7682
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.7544
+      },
+      {
+        "chunk_id": "acayucan-1779-c12",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 11",
+        "folio_label": "s/f",
+        "score": 0.7033
+      }
+    ],
+    "yalalag-1778-c06": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c06",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.7346
+      },
+      {
+        "chunk_id": "acayucan-1779-c10",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.6695
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6273
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c07",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6239
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c09",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.6197
+      }
+    ],
+    "yalalag-1778-c07": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c09",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7921
+      },
+      {
+        "chunk_id": "huamelula-1781-c05",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Matrimonios, servicio del novio y gastos)",
+        "folio_label": "635v",
+        "score": 0.7589
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7104
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7076
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7053
+      }
+    ],
+    "yalalag-1778-c08": [
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.7514
+      },
+      {
+        "chunk_id": "acayucan-1779-c09",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7215
+      },
+      {
+        "chunk_id": "huamelula-1781-c09",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "637v–638r",
+        "score": 0.7063
+      },
+      {
+        "chunk_id": "acayucan-1779-c05",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.685
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6681
+      }
+    ],
+    "yalalag-1778-c09": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7275
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.709
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.6964
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6912
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6798
+      }
+    ],
+    "yalalag-1778-c10": [
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7409
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7373
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7244
+      },
+      {
+        "chunk_id": "huamelula-1781-c11",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "639r",
+        "score": 0.7196
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.7049
+      }
+    ],
+    "yalalag-1778-c11": [
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.7567
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.7073
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6989
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6867
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6728
+      }
+    ],
+    "yalalag-1778-c12": [
+      {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.7131
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c18",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.7053
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.6947
+      },
+      {
+        "chunk_id": "huamelula-1781-c11",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "639r",
+        "score": 0.6678
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c08",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Diligencia de publicación y certificación (1780–1783)",
+        "folio_label": "278v",
+        "score": 0.6659
+      }
+    ],
+    "acayucan-1779-c01": [
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.8067
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.7573
+      },
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7546
+      },
+      {
+        "chunk_id": "chinameca-1779-c01",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Encabezado y nómina de pueblos del curato",
+        "folio_label": "s/f",
+        "score": 0.7394
+      },
+      {
+        "chunk_id": "yalalag-1778-c01",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "s/f",
+        "score": 0.7371
+      }
+    ],
+    "acayucan-1779-c02": [
+      {
+        "chunk_id": "yalalag-1778-c02",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.8406
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c10",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.8385
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.7741
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c02",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Iglesia, cálices, llaves e imágenes)",
+        "folio_label": "623v–624v",
+        "score": 0.7153
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6915
+      }
+    ],
+    "acayucan-1779-c03": [
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.7755
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c03",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia y vicario)",
+        "folio_label": "624v–625v",
+        "score": 0.7655
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.7585
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7428
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.731
+      }
+    ],
+    "acayucan-1779-c04": [
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.753
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c03",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7277
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c12",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 11",
+        "folio_label": "s/f",
+        "score": 0.7041
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c07",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6915
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.6516
+      }
+    ],
+    "acayucan-1779-c05": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.6887
+      },
+      {
+        "chunk_id": "yalalag-1778-c08",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.685
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6753
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.674
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.6578
+      }
+    ],
+    "acayucan-1779-c06": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c04",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 3a",
+        "folio_label": "277v",
+        "score": 0.8666
+      },
+      {
+        "chunk_id": "yalalag-1778-c05",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7682
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7583
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.731
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.6839
+      }
+    ],
+    "acayucan-1779-c07": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c09",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7175
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6964
+      },
+      {
+        "chunk_id": "huamelula-1781-c05",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Matrimonios, servicio del novio y gastos)",
+        "folio_label": "635v",
+        "score": 0.6695
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6342
+      },
+      {
+        "chunk_id": "yalalag-1778-c09",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.633
+      }
+    ],
+    "acayucan-1779-c08": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c08",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.729
+      },
+      {
+        "chunk_id": "nexapa-1781-c06",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 5",
+        "folio_label": "620r",
+        "score": 0.6893
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.6872
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.685
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.6425
+      }
+    ],
+    "acayucan-1779-c09": [
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.7563
+      },
+      {
+        "chunk_id": "yalalag-1778-c08",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.7215
+      },
+      {
+        "chunk_id": "huamelula-1781-c09",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "637v–638r",
+        "score": 0.7141
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6813
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.6735
+      }
+    ],
+    "acayucan-1779-c10": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c06",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.7132
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c11",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 10",
+        "folio_label": "s/f",
+        "score": 0.6968
+      },
+      {
+        "chunk_id": "yalalag-1778-c06",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.6695
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.6666
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c07",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6563
+      }
+    ],
+    "acayucan-1779-c11": [
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.7222
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.7182
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c05",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 4a",
+        "folio_label": "277v",
+        "score": 0.7169
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.7118
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.711
+      }
+    ],
+    "acayucan-1779-c12": [
+      {
+        "chunk_id": "yalalag-1778-c05",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7033
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.6817
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.6585
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6471
+      },
+      {
+        "chunk_id": "yalalag-1778-c09",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.6447
+      }
+    ],
+    "acayucan-1779-c13": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7583
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.7323
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.732
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7311
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7306
+      }
+    ],
+    "acayucan-1779-c14": [
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.6516
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c07",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+        "folio_label": "629r–629v",
+        "score": 0.6385
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.6332
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.6057
+      },
+      {
+        "chunk_id": "yalalag-1778-c11",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+        "folio_label": "s/f",
+        "score": 0.6032
+      }
+    ],
+    "acayucan-1779-c15": [
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6808
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6441
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6399
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.6384
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.6327
+      }
+    ],
+    "chinameca-1779-c01": [
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7394
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.7373
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.7115
+      },
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7111
+      },
+      {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.6832
+      }
+    ],
+    "chinameca-1779-c02": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c15",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 14",
+        "folio_label": "s/f",
+        "score": 0.69
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6775
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c05",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 4a",
+        "folio_label": "277v",
+        "score": 0.6757
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6596
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6593
+      }
+    ],
+    "chinameca-1779-c03": [
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.629
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c15",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 14",
+        "folio_label": "s/f",
+        "score": 0.6275
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6136
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c05",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 4a",
+        "folio_label": "277v",
+        "score": 0.6047
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6027
+      }
+    ],
+    "chinameca-1779-c04": [
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6088
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c05",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 4a",
+        "folio_label": "277v",
+        "score": 0.5885
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.5793
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.5781
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c07",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+        "folio_label": "629r–629v",
+        "score": 0.5693
+      }
+    ],
+    "chinameca-1779-c05": [
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6642
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c07",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+        "folio_label": "629r–629v",
+        "score": 0.653
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c15",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 14",
+        "folio_label": "s/f",
+        "score": 0.6466
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c05",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 4a",
+        "folio_label": "277v",
+        "score": 0.6331
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.6213
+      }
+    ],
+    "chinameca-1779-c06": [
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.5696
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.5635
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.5502
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.5381
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.5363
+      }
+    ],
+    "chinameca-1779-c07": [
+      {
+        "chunk_id": "tequisistlan-1781-c07",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
+        "folio_label": "629r–629v",
+        "score": 0.6291
+      },
+      {
+        "chunk_id": "nexapa-1781-c04",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 3",
+        "folio_label": "618v–619r",
+        "score": 0.6122
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.6115
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.5857
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c15",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 14",
+        "folio_label": "s/f",
+        "score": 0.5804
+      }
+    ],
+    "guaxolotitlan-1780-c01": [
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7846
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7573
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.7502
+      },
+      {
+        "chunk_id": "yalalag-1778-c01",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "s/f",
+        "score": 0.7282
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.7192
+      }
+    ],
+    "guaxolotitlan-1780-c02": [
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.7741
+      },
+      {
+        "chunk_id": "yalalag-1778-c02",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.773
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c10",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.7267
+      },
+      {
+        "chunk_id": "nexapa-1781-c03",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 2",
+        "folio_label": "617v–618v",
+        "score": 0.7205
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.7073
+      }
+    ],
+    "guaxolotitlan-1780-c03": [
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.7675
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.7451
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c03",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7387
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.738
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7334
+      }
+    ],
+    "guaxolotitlan-1780-c04": [
+      {
+        "chunk_id": "acayucan-1779-c06",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 5",
+        "folio_label": "s/f",
+        "score": 0.8666
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7715
+      },
+      {
+        "chunk_id": "yalalag-1778-c05",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7689
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.7408
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.6976
+      }
+    ],
+    "guaxolotitlan-1780-c05": [
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.7169
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.6794
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6771
+      },
+      {
+        "chunk_id": "chinameca-1779-c02",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Cofradía del Santísimo Sacramento de Chinameca",
+        "folio_label": "s/f",
+        "score": 0.6757
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c07",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6567
+      }
+    ],
+    "guaxolotitlan-1780-c06": [
+      {
+        "chunk_id": "nexapa-1781-c06",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 5",
+        "folio_label": "620r",
+        "score": 0.7852
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.7494
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c08",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.715
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6984
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.6982
+      }
+    ],
+    "guaxolotitlan-1780-c07": [
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.8007
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7583
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.752
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7489
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.7434
+      }
+    ],
+    "guaxolotitlan-1780-c08": [
+      {
+        "chunk_id": "huamelula-1781-c11",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "639r",
+        "score": 0.7371
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.69
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.6659
+      },
+      {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.6553
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6475
+      }
+    ],
+    "nexapa-1781-c01": [
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.7897
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.7652
+      },
+      {
+        "chunk_id": "yalalag-1778-c01",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "s/f",
+        "score": 0.7602
+      },
+      {
+        "chunk_id": "chinameca-1779-c01",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Encabezado y nómina de pueblos del curato",
+        "folio_label": "s/f",
+        "score": 0.7373
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7366
+      }
+    ],
+    "nexapa-1781-c02": [
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.7593
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.756
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7489
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7428
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.7417
+      }
+    ],
+    "nexapa-1781-c03": [
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.7434
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.7205
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.7001
+      },
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.69
+      },
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.6863
+      }
+    ],
+    "nexapa-1781-c04": [
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.7099
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6904
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6581
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.6496
+      },
+      {
+        "chunk_id": "huamelula-1781-c07",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Exención de alcabala)",
+        "folio_label": "637r–637v",
+        "score": 0.6476
+      }
+    ],
+    "nexapa-1781-c05": [
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.731
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.7182
+      },
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.704
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c15",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 14",
+        "folio_label": "s/f",
+        "score": 0.7011
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.6952
+      }
+    ],
+    "nexapa-1781-c06": [
+      {
+        "chunk_id": "huamelula-1781-c04",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
+        "folio_label": "635r–635v",
+        "score": 0.7975
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.7852
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7353
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c08",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.7265
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.6985
+      }
+    ],
+    "nexapa-1781-c07": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.8007
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.7717
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7446
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7409
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7334
+      }
+    ],
+    "nexapa-1781-c08": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c18",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.7391
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.7131
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.7003
+      },
+      {
+        "chunk_id": "huamelula-1781-c11",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "639r",
+        "score": 0.6871
+      },
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.6849
+      }
+    ],
+    "tequisistlan-1781-c01": [
+      {
+        "chunk_id": "huamelula-1781-c01",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "632r–633r",
+        "score": 0.8074
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.8067
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.7652
+      },
+      {
+        "chunk_id": "yalalag-1778-c01",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "s/f",
+        "score": 0.7626
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.7502
+      }
+    ],
+    "tequisistlan-1781-c02": [
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.7183
+      },
+      {
+        "chunk_id": "acayucan-1779-c02",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.7153
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.6852
+      },
+      {
+        "chunk_id": "nexapa-1781-c03",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 2",
+        "folio_label": "617v–618v",
+        "score": 0.6761
+      },
+      {
+        "chunk_id": "yalalag-1778-c02",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.669
+      }
+    ],
+    "tequisistlan-1781-c03": [
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.7773
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7655
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.7072
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c02",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 1",
+        "folio_label": "s/f",
+        "score": 0.6966
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6837
+      }
+    ],
+    "tequisistlan-1781-c04": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c03",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 2a",
+        "folio_label": "227r–277v",
+        "score": 0.7675
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.756
+      },
+      {
+        "chunk_id": "acayucan-1779-c04",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.753
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c03",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7415
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.719
+      }
+    ],
+    "tequisistlan-1781-c05": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.8152
+      },
+      {
+        "chunk_id": "yalalag-1778-c05",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.7544
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c04",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 3a",
+        "folio_label": "277v",
+        "score": 0.7408
+      },
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.735
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7323
+      }
+    ],
+    "tequisistlan-1781-c06": [
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.7556
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.7222
+      },
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.6771
+      },
+      {
+        "chunk_id": "acayucan-1779-c14",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
+        "folio_label": "s/f",
+        "score": 0.6516
+      },
+      {
+        "chunk_id": "nexapa-1781-c04",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 3",
+        "folio_label": "618v–619r",
+        "score": 0.6496
+      }
+    ],
+    "tequisistlan-1781-c07": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c07",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6706
+      },
+      {
+        "chunk_id": "huamelula-1781-c02",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Ornamentos, vasos sagrados, retablo y llaves)",
+        "folio_label": "633r–634r",
+        "score": 0.6583
+      },
+      {
+        "chunk_id": "chinameca-1779-c05",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Hermandad de la Purísima Concepción (Cosoliacaque)",
+        "folio_label": "s/f",
+        "score": 0.653
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.6483
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.6478
+      }
+    ],
+    "tequisistlan-1781-c08": [
+      {
+        "chunk_id": "huamelula-1781-c07",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 6 (Exención de alcabala)",
+        "folio_label": "637r–637v",
+        "score": 0.7893
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.711
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.7101
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c13",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7064
+      },
+      {
+        "chunk_id": "huamelula-1781-c06",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)",
+        "folio_label": "635v–637r",
+        "score": 0.7013
+      }
+    ],
+    "tequisistlan-1781-c09": [
+      {
+        "chunk_id": "huamelula-1781-c09",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "637v–638r",
+        "score": 0.8251
+      },
+      {
+        "chunk_id": "acayucan-1779-c09",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7563
+      },
+      {
+        "chunk_id": "yalalag-1778-c08",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.7514
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.7169
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7129
+      }
+    ],
+    "tequisistlan-1781-c10": [
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.7734
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7116
+      },
+      {
+        "chunk_id": "huamelula-1781-c08",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Inventario de bienes eclesiásticos)",
+        "folio_label": "637v",
+        "score": 0.6936
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.6823
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6762
+      }
+    ],
+    "tequisistlan-1781-c11": [
+      {
+        "chunk_id": "huamelula-1781-c11",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "639r",
+        "score": 0.7581
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c18",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.7122
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7049
+      },
+      {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.7003
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.6947
+      }
+    ],
+    "huamelula-1781-c01": [
+      {
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.8074
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
+        "score": 0.7897
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.7846
+      },
+      {
+        "chunk_id": "yalalag-1778-c01",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "s/f",
+        "score": 0.7567
+      },
+      {
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7546
+      }
+    ],
+    "huamelula-1781-c02": [
+      {
+        "chunk_id": "yalalag-1778-c11",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+        "folio_label": "s/f",
+        "score": 0.7567
+      },
+      {
+        "chunk_id": "nexapa-1781-c03",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 2",
+        "folio_label": "617v–618v",
+        "score": 0.7434
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c02",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 1 (Iglesia, cálices, llaves e imágenes)",
+        "folio_label": "623v–624v",
+        "score": 0.7183
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.715
+      },
+      {
+        "chunk_id": "nexapa-1781-c04",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 3",
+        "folio_label": "618v–619r",
+        "score": 0.7099
+      }
+    ],
+    "huamelula-1781-c03": [
+      {
+        "chunk_id": "tequisistlan-1781-c03",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia y vicario)",
+        "folio_label": "624v–625v",
+        "score": 0.7773
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.7755
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7593
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.7517
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7378
+      }
+    ],
+    "huamelula-1781-c04": [
+      {
+        "chunk_id": "nexapa-1781-c06",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 5",
+        "folio_label": "620r",
+        "score": 0.7975
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.7494
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7434
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7218
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c08",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.7108
+      }
+    ],
+    "huamelula-1781-c05": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c09",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7801
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.7589
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6922
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.6774
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.6771
+      }
+    ],
+    "huamelula-1781-c06": [
+      {
+        "chunk_id": "tequisistlan-1781-c06",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
+        "folio_label": "626v–629r",
+        "score": 0.7556
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.731
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.7118
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.7013
+      },
+      {
+        "chunk_id": "nexapa-1781-c04",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 3",
+        "folio_label": "618v–619r",
+        "score": 0.6904
+      }
+    ],
+    "huamelula-1781-c07": [
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.7893
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c11",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 10",
+        "folio_label": "s/f",
+        "score": 0.6898
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c13",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.6632
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c05",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 4 (Sacramentos, arancel y servicios)",
+        "folio_label": "626r–626v",
+        "score": 0.6518
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.6508
+      }
+    ],
+    "huamelula-1781-c08": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c14",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 13",
+        "folio_label": "s/f",
+        "score": 0.7235
+      },
+      {
+        "chunk_id": "acayucan-1779-c11",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
+        "folio_label": "s/f",
+        "score": 0.7107
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c08",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 7 (Libros de cofradías y exención de alcabala)",
+        "folio_label": "629v–630v",
+        "score": 0.7101
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c02",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 1a",
+        "folio_label": "227r",
+        "score": 0.7073
+      },
+      {
+        "chunk_id": "yalalag-1778-c11",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
+        "folio_label": "s/f",
+        "score": 0.7073
+      }
+    ],
+    "huamelula-1781-c09": [
+      {
+        "chunk_id": "tequisistlan-1781-c09",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 8 (Facultades de absolución)",
+        "folio_label": "630v–631r",
+        "score": 0.8251
+      },
+      {
+        "chunk_id": "acayucan-1779-c09",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.7141
+      },
+      {
+        "chunk_id": "yalalag-1778-c08",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 7",
+        "folio_label": "s/f",
+        "score": 0.7063
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.6943
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.6846
+      }
+    ],
+    "huamelula-1781-c10": [
+      {
+        "chunk_id": "tequisistlan-1781-c10",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 9 (Libro de cordilleras y publicación)",
+        "folio_label": "631r–631v",
+        "score": 0.7734
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7717
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7243
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7126
+      },
+      {
+        "chunk_id": "nexapa-1781-c02",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 1",
+        "folio_label": "616v–617v",
+        "score": 0.7035
+      }
+    ],
+    "huamelula-1781-c11": [
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.7581
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c08",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Diligencia de publicación y certificación (1780–1783)",
+        "folio_label": "278v",
+        "score": 0.7371
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.7196
+      },
+      {
+        "chunk_id": "nexapa-1781-c07",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Cláusula final y publicación",
+        "folio_label": "620r–621r",
+        "score": 0.7158
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.7084
+      }
+    ],
+    "tabaa-1784-c01": [
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.6749
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.6574
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6501
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6379
+      },
+      {
+        "chunk_id": "acayucan-1779-c13",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 12",
+        "folio_label": "s/f",
+        "score": 0.6217
+      }
+    ],
+    "tabaa-1784-c02": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.652
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.6216
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.617
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6021
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.5981
+      }
+    ],
+    "tabaa-1784-c03": [
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.5698
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c07",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 6a",
+        "folio_label": "278r–278v",
+        "score": 0.5601
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c05",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Providencia 4",
+        "folio_label": "s/f",
+        "score": 0.5575
+      },
+      {
+        "chunk_id": "acayucan-1779-c10",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 9",
+        "folio_label": "s/f",
+        "score": 0.5513
+      },
+      {
+        "chunk_id": "acayucan-1779-c03",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 2",
+        "folio_label": "s/f",
+        "score": 0.5472
+      }
+    ],
+    "tabaa-1784-c04": [
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.5673
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.552
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.5326
+      },
+      {
+        "chunk_id": "acayucan-1779-c09",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Providencia 8",
+        "folio_label": "s/f",
+        "score": 0.527
+      },
+      {
+        "chunk_id": "yalalag-1778-c07",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 6",
+        "folio_label": "s/f",
+        "score": 0.5223
+      }
+    ],
+    "tabaa-1784-c05": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.6362
+      },
+      {
+        "chunk_id": "yalalag-1778-c04",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Providencia 3",
+        "folio_label": "s/f",
+        "score": 0.6277
+      },
+      {
+        "chunk_id": "huamelula-1781-c03",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Providencia 2 (Residencia, vicario, doctrina y entierros)",
+        "folio_label": "634r–635r",
+        "score": 0.6124
+      },
+      {
+        "chunk_id": "nexapa-1781-c05",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 4",
+        "folio_label": "619r–620r",
+        "score": 0.6103
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6059
+      }
+    ],
+    "tabaa-1784-c06": [
+      {
+        "chunk_id": "guaxolotitlan-1780-c06",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Providencia 5a",
+        "folio_label": "277v–278r",
+        "score": 0.6863
+      },
+      {
+        "chunk_id": "tequisistlan-1781-c04",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Providencia 3 (Misas, doctrina y escuelas)",
+        "folio_label": "625v–626r",
+        "score": 0.6764
+      },
+      {
+        "chunk_id": "nexapa-1781-c06",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Providencia 5",
+        "folio_label": "620r",
+        "score": 0.652
+      },
+      {
+        "chunk_id": "huamelula-1781-c10",
+        "doc_id": "huamelula-1781",
+        "curato": "Huamelula",
+        "curato_display": "San Pedro Huamelula",
+        "year": 1781,
+        "section_title": "Exhortación final, soldados y libro de cordilleras",
+        "folio_label": "638r–639r",
+        "score": 0.6322
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6309
+      }
+    ],
+    "tabaa-1784-c07": [
+      {
+        "chunk_id": "tequisistlan-1781-c11",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
+        "year": 1781,
+        "section_title": "Diligencia de publicación y certificación (1781–1783)",
+        "folio_label": "631v",
+        "score": 0.6733
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c18",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.6638
+      },
+      {
+        "chunk_id": "yalalag-1778-c10",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6583
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.6297
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6278
+      }
+    ]
+  }
+}

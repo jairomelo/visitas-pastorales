@@ -1,0 +1,985 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.583333,
+          17.006944
+        ]
+      },
+      "properties": {
+        "curato": "Tlacochahuaya",
+        "obispado": "Oaxaca",
+        "partido": "Oaxaca",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "San Jerónimo Tlacochahuaya",
+          "San Geronimo Tlacochahuaya"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170013/",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "tlacochahuaya",
+        "doc_id": "tlacochahuaya-1778",
+        "doc_title": "Auto de visita de San Jerónimo Tlacochahuaya, 1778",
+        "visit_date": "1778-11-14",
+        "visit_date_display": "14 de noviembre de 1778",
+        "year": 1778,
+        "itinerary_order": 1,
+        "chunk_count": 18,
+        "actor_count": 5,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "tlacochahuaya-1778",
+            "chunk_id": "tlacochahuaya-1778-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "tlacochahuaya-1778",
+            "chunk_id": "tlacochahuaya-1778-c18",
+            "folio": "s/f",
+            "section_title": "Certificación de copia (1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.177778,
+          17.184722
+        ]
+      },
+      "properties": {
+        "curato": "Yalalag",
+        "obispado": "Oaxaca",
+        "partido": "Villa Alta",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "San Juan Yalalag",
+          "San Juan Bautista Yalalag"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170745/",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "yalalag",
+        "doc_id": "yalalag-1778",
+        "doc_title": "Auto de visita de San Juan Bautista Yalalag, 1778",
+        "visit_date": "1778-12-10",
+        "visit_date_display": "10 de diciembre de 1778",
+        "year": 1778,
+        "itinerary_order": 2,
+        "chunk_count": 12,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "yalalag-1778",
+            "chunk_id": "yalalag-1778-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "yalalag-1778",
+            "chunk_id": "yalalag-1778-c12",
+            "folio": "s/f",
+            "section_title": "Certificación de copia (1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.913889,
+          17.948056
+        ]
+      },
+      "properties": {
+        "curato": "Acayucan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Martín Acayucan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1000212/",
+        "whg_id": "place:whg:14:1000212",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "acayucan",
+        "doc_id": "acayucan-1779",
+        "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+        "visit_date": "1779-02-13",
+        "visit_date_display": "13–15 de febrero de 1779",
+        "year": 1779,
+        "itinerary_order": 3,
+        "chunk_count": 15,
+        "actor_count": 9,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y proemio (Resumen)"
+          },
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c14",
+            "folio": "s/f",
+            "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)"
+          },
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c15",
+            "folio": "s/f",
+            "section_title": "Providencias sobre libros parroquiales de bautismos"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.872778,
+          18.2325
+        ]
+      },
+      "properties": {
+        "curato": "Soteapan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Pedro Soteapan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004164/",
+        "whg_id": "place:whg:14:1004164",
+        "place_type": "sujeto",
+        "parent_curato": "Acayucan",
+        "coord_precision": "hgis",
+        "place_id": "soteapan",
+        "doc_id": "acayucan-1779",
+        "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+        "visit_date": "1779-02-13",
+        "visit_date_display": "13–15 de febrero de 1779",
+        "year": 1779,
+        "itinerary_order": 3,
+        "chunk_count": 1,
+        "actor_count": 0,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c03",
+            "folio": "s/f",
+            "section_title": "Providencia 2"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.840278,
+          18.218056
+        ]
+      },
+      "properties": {
+        "curato": "Mecayapan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "Santiago Mecayapan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004156/",
+        "whg_id": "place:whg:14:1004156",
+        "place_type": "sujeto",
+        "parent_curato": "Acayucan",
+        "coord_precision": "hgis",
+        "place_id": "mecayapan",
+        "doc_id": "acayucan-1779",
+        "doc_title": "Providencias de visita de San Martín Acayucan, 1779",
+        "visit_date": "1779-02-13",
+        "visit_date_display": "13–15 de febrero de 1779",
+        "year": 1779,
+        "itinerary_order": 3,
+        "chunk_count": 2,
+        "actor_count": 0,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c03",
+            "folio": "s/f",
+            "section_title": "Providencia 2"
+          },
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c11",
+            "folio": "s/f",
+            "section_title": "Providencia 10 (Cofradías, hermandades y ganado)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.676944,
+          18.016944
+        ]
+      },
+      "properties": {
+        "curato": "Chinameca",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Juan Chinameca"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004150/",
+        "whg_id": "place:whg:14:1004150",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "chinameca",
+        "doc_id": "chinameca-1779",
+        "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+        "visit_date": "1779-02-20",
+        "visit_date_display": "Año de 1779",
+        "year": 1779,
+        "itinerary_order": 4,
+        "chunk_count": 7,
+        "actor_count": 5,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c11",
+            "folio": "s/f",
+            "section_title": "Providencia 10 (Cofradías, hermandades y ganado)"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y nómina de pueblos del curato"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c02",
+            "folio": "s/f",
+            "section_title": "Cofradía del Santísimo Sacramento de Chinameca"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c06",
+            "folio": "s/f",
+            "section_title": "Hermandades y cofradías de San Francisco Minzapan"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c07",
+            "folio": "s/f",
+            "section_title": "Cofradía de Ntra. Sra. de la Concepción (La Gachupina), Chinameca"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.716389,
+          17.963889
+        ]
+      },
+      "properties": {
+        "curato": "Xaltipam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Francisco Xaltipam",
+          "Jáltipan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004154/",
+        "whg_id": "place:whg:14:1004154",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis",
+        "place_id": "xaltipam",
+        "doc_id": "chinameca-1779",
+        "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+        "visit_date": "1779-02-20",
+        "visit_date_display": "Año de 1779",
+        "year": 1779,
+        "itinerary_order": 4,
+        "chunk_count": 2,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y nómina de pueblos del curato"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c03",
+            "folio": "s/f",
+            "section_title": "Cofradías de Xaltipam y Otiapam"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.663889,
+          18.006389
+        ]
+      },
+      "properties": {
+        "curato": "Otiapam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Francisco Otiapam",
+          "Oteapan",
+          "San Pedro Oteapan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004161/",
+        "whg_id": "place:whg:14:1004161",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis",
+        "place_id": "otiapam",
+        "doc_id": "chinameca-1779",
+        "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+        "visit_date": "1779-02-20",
+        "visit_date_display": "Año de 1779",
+        "year": 1779,
+        "itinerary_order": 4,
+        "chunk_count": 3,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "acayucan-1779",
+            "chunk_id": "acayucan-1779-c03",
+            "folio": "s/f",
+            "section_title": "Providencia 2"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y nómina de pueblos del curato"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c03",
+            "folio": "s/f",
+            "section_title": "Cofradías de Xaltipam y Otiapam"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.636944,
+          17.995278
+        ]
+      },
+      "properties": {
+        "curato": "Cosoliacaque",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Felipe Cosoliacaque",
+          "San Felipe y Santiago Cosoleacaque",
+          "Cosoleacaque"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004151/",
+        "whg_id": "place:whg:14:1004151",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis",
+        "place_id": "cosoliacaque",
+        "doc_id": "chinameca-1779",
+        "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+        "visit_date": "1779-02-20",
+        "visit_date_display": "Año de 1779",
+        "year": 1779,
+        "itinerary_order": 4,
+        "chunk_count": 3,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y nómina de pueblos del curato"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c03",
+            "folio": "s/f",
+            "section_title": "Cofradías de Xaltipam y Otiapam"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c04",
+            "folio": "s/f",
+            "section_title": "Cofradía de Ntra. Sra. de la Natividad de Cosoliacaque"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.726944,
+          18.138333
+        ]
+      },
+      "properties": {
+        "curato": "Minzapam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": [
+          "San Francisco Minzapam",
+          "San Francisco Minzapan",
+          "Minzapan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004157/",
+        "whg_id": "place:whg:14:1004157",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis",
+        "place_id": "minzapam",
+        "doc_id": "chinameca-1779",
+        "doc_title": "Testimonio de Santa Visita del curato de Chinameca y pueblos sujetos, 1779",
+        "visit_date": "1779-02-20",
+        "visit_date_display": "Año de 1779",
+        "year": 1779,
+        "itinerary_order": 4,
+        "chunk_count": 2,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c01",
+            "folio": "s/f",
+            "section_title": "Encabezado y nómina de pueblos del curato"
+          },
+          {
+            "doc_id": "chinameca-1779",
+            "chunk_id": "chinameca-1779-c06",
+            "folio": "s/f",
+            "section_title": "Hermandades y cofradías de San Francisco Minzapan"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8825,
+          17.276389
+        ]
+      },
+      "properties": {
+        "curato": "Guaxolotitlán",
+        "obispado": "Oaxaca",
+        "partido": "Guaxolotitlán (Huitzo)",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "San Pablo Guaxolotitlán",
+          "San Pablo Huitzo",
+          "San Pablo Huexolotitlan",
+          "Guizo",
+          "Huizo"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1000153/",
+        "whg_id": "place:whg:14:1000153",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "guaxolotitlan",
+        "doc_id": "guaxolotitlan-1780",
+        "doc_title": "Auto de visita de San Pablo Guaxolotitlán (Huitzo), 1780",
+        "visit_date": "1780-06-09",
+        "visit_date_display": "9 de junio de 1780",
+        "year": 1780,
+        "itinerary_order": 5,
+        "chunk_count": 8,
+        "actor_count": 5,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "guaxolotitlan-1780",
+            "chunk_id": "guaxolotitlan-1780-c01",
+            "folio": "227r",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "guaxolotitlan-1780",
+            "chunk_id": "guaxolotitlan-1780-c08",
+            "folio": "278v",
+            "section_title": "Diligencia de publicación y certificación (1780–1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.978333,
+          16.607778
+        ]
+      },
+      "properties": {
+        "curato": "Nexapa",
+        "obispado": "Oaxaca",
+        "partido": "Nexapa",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Santo Domingo Nexapa",
+          "Nexapam",
+          "Villa de Nejapa",
+          "Nejapa de Madero"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002583/",
+        "whg_id": "place:whg:14:1002583",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "nexapa",
+        "doc_id": "nexapa-1781",
+        "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+        "visit_date": "1781-12-17",
+        "visit_date_display": "17 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 6,
+        "chunk_count": 8,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "nexapa-1781",
+            "chunk_id": "nexapa-1781-c01",
+            "folio": "616r–616v",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "nexapa-1781",
+            "chunk_id": "nexapa-1781-c02",
+            "folio": "616v–617v",
+            "section_title": "Providencia 1"
+          },
+          {
+            "doc_id": "nexapa-1781",
+            "chunk_id": "nexapa-1781-c08",
+            "folio": "621r",
+            "section_title": "Certificación (10 de septiembre de 1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.973611,
+          16.428333
+        ]
+      },
+      "properties": {
+        "curato": "San Bartolomé Yautepec",
+        "obispado": "Oaxaca",
+        "partido": "Nexapa",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Yautepec",
+          "San Bartolome Yautepec"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002609/",
+        "whg_id": "place:whg:14:1002609",
+        "place_type": "sujeto",
+        "parent_curato": "Nexapa",
+        "coord_precision": "hgis",
+        "place_id": "san-bartolome-yautepec",
+        "doc_id": "nexapa-1781",
+        "doc_title": "Auto de visita de Santo Domingo Nexapa (en San Bartolomé Yautepec), 1781",
+        "visit_date": "1781-12-17",
+        "visit_date_display": "17 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 6,
+        "chunk_count": 1,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "nexapa-1781",
+            "chunk_id": "nexapa-1781-c01",
+            "folio": "616r–616v",
+            "section_title": "Encabezado y proemio"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.603333,
+          16.399167
+        ]
+      },
+      "properties": {
+        "curato": "Tequisitlán",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Tequisistlán",
+          "Magdalena Tequisistlan",
+          "Tequiasistlan"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "",
+        "whg_id": "place:whg:14:1002660",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "tequisitlan",
+        "doc_id": "tequisistlan-1781",
+        "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+        "visit_date": "1781-12-22",
+        "visit_date_display": "22 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 7,
+        "chunk_count": 11,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c01",
+            "folio": "623r–623v",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c03",
+            "folio": "624v–625v",
+            "section_title": "Providencia 2 (Residencia y vicario)"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c06",
+            "folio": "626v–629r",
+            "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.725833,
+          16.299444
+        ]
+      },
+      "properties": {
+        "curato": "Santa María Asunción Tlacolula",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Tlacolula",
+          "Asunción Tlacolula (Tlacolulita)"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002402/",
+        "whg_id": "place:whg:14:1002402",
+        "place_type": "sujeto",
+        "parent_curato": "Tequisitlán",
+        "coord_precision": "hgis",
+        "place_id": "santa-maria-asuncion-tlacolula",
+        "doc_id": "tequisistlan-1781",
+        "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+        "visit_date": "1781-12-22",
+        "visit_date_display": "22 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 7,
+        "chunk_count": 6,
+        "actor_count": 3,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c01",
+            "folio": "623r–623v",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c02",
+            "folio": "623v–624v",
+            "section_title": "Providencia 1 (Iglesia, cálices, llaves e imágenes)"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c03",
+            "folio": "624v–625v",
+            "section_title": "Providencia 2 (Residencia y vicario)"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c05",
+            "folio": "626r–626v",
+            "section_title": "Providencia 4 (Sacramentos, arancel y servicios)"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c06",
+            "folio": "626v–629r",
+            "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)"
+          },
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c11",
+            "folio": "631v",
+            "section_title": "Diligencia de publicación y certificación (1781–1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.852778,
+          16.126944
+        ]
+      },
+      "properties": {
+        "curato": "Zapotitlán",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Santa María Zapotitlán"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002405/",
+        "whg_id": "place:whg:14:1002405",
+        "place_type": "sujeto",
+        "parent_curato": "Tequisitlán",
+        "coord_precision": "hgis",
+        "place_id": "zapotitlan",
+        "doc_id": "tequisistlan-1781",
+        "doc_title": "Auto de visita de Tequisistlán (en Tlacolula), 1781",
+        "visit_date": "1781-12-22",
+        "visit_date_display": "22 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 7,
+        "chunk_count": 1,
+        "actor_count": 1,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "tequisistlan-1781",
+            "chunk_id": "tequisistlan-1781-c07",
+            "folio": "629r–629v",
+            "section_title": "Providencia 6 (Hermandades de Zapotitlán)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.665278,
+          16.025
+        ]
+      },
+      "properties": {
+        "curato": "Huamelula",
+        "obispado": "Oaxaca",
+        "partido": "Huatulco",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "San Pedro Huamelula",
+          "Guamelula",
+          "San Pedro Guamelula"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "",
+        "whg_id": "place:whg:14:1000152",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "huamelula",
+        "doc_id": "huamelula-1781",
+        "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+        "visit_date": "1781-12-26",
+        "visit_date_display": "26 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 8,
+        "chunk_count": 11,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "huamelula-1781",
+            "chunk_id": "huamelula-1781-c01",
+            "folio": "632r–633r",
+            "section_title": "Encabezado y proemio"
+          },
+          {
+            "doc_id": "huamelula-1781",
+            "chunk_id": "huamelula-1781-c11",
+            "folio": "639r",
+            "section_title": "Diligencia de publicación y certificación (1781–1783)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.673611,
+          15.983889
+        ]
+      },
+      "properties": {
+        "curato": "Santiago Astata",
+        "obispado": "Oaxaca",
+        "partido": "Huatulco",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "Astata"
+        ],
+        "gazetteer": "Navarro y Noriega (1963)",
+        "gazetteer_uri": "",
+        "place_type": "sujeto",
+        "parent_curato": "Huamelula",
+        "coord_precision": "referencia_bibliografica",
+        "place_id": "santiago-astata",
+        "doc_id": "huamelula-1781",
+        "doc_title": "Auto de visita de San Pedro Huamelula, 1781",
+        "visit_date": "1781-12-26",
+        "visit_date_display": "26 de diciembre de 1781",
+        "year": 1781,
+        "itinerary_order": 8,
+        "chunk_count": 1,
+        "actor_count": 1,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "huamelula-1781",
+            "chunk_id": "huamelula-1781-c06",
+            "folio": "635v–637r",
+            "section_title": "Providencia 5 (Cofradía del Rosario y Santo Cristo de Astata)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.208333,
+          17.304167
+        ]
+      },
+      "properties": {
+        "curato": "Tabaa",
+        "obispado": "Oaxaca",
+        "partido": "Villa Alta",
+        "intendencia": "Oaxaca",
+        "alternate_names": [
+          "San Juan Tabaá",
+          "San Juan Tabaa"
+        ],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002986/",
+        "whg_id": "place:whg:14:1002986",
+        "place_type": "informe",
+        "parent_curato": null,
+        "coord_precision": "hgis",
+        "place_id": "tabaa",
+        "doc_id": "tabaa-1784",
+        "doc_title": "Informe sobre el castigo de azotes en San Juan Tabaá, 1784",
+        "visit_date": "1784-01-15",
+        "visit_date_display": "15 de enero de 1784",
+        "year": 1784,
+        "itinerary_order": 9,
+        "chunk_count": 7,
+        "actor_count": 2,
+        "mentioned_in_chunks": [
+          {
+            "doc_id": "tabaa-1784",
+            "chunk_id": "tabaa-1784-c01",
+            "folio": "879r–880r",
+            "section_title": "Encabezado, exordio y causas de las costumbres"
+          },
+          {
+            "doc_id": "tabaa-1784",
+            "chunk_id": "tabaa-1784-c07",
+            "folio": "881r",
+            "section_title": "Cláusula final y firma (15 de enero de 1784)"
+          }
+        ]
+      }
+    }
+  ]
+}

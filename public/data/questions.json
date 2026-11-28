@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "q-cofradias-prestamos",
+      "question": "¿Cómo administraban las cofradías sus fondos, préstamos a réditos, fiados y deudores?",
+      "author_focus": "Laura Machuca / Huemac Escalona / Selene García",
+      "thematic_tag": "finanzas_bienes",
+      "query": "dinero prestado réditos censo principal deudores cofradías fiado arca",
+      "top_chunks": [
+        {
+          "chunk_id": "acayucan-1779-c11",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.6047
+        },
+        {
+          "chunk_id": "nexapa-1781-c04",
+          "doc_id": "nexapa-1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "folio_label": "618v–619r",
+          "score": 0.5369
+        },
+        {
+          "chunk_id": "yalalag-1778-c11",
+          "doc_id": "yalalag-1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5209
+        }
+      ]
+    },
+    {
+      "id": "q-ganado-cofradias",
+      "question": "¿Qué problemas reportaban las visitas sobre haciendas de ganado y chinchorros de cofradías?",
+      "author_focus": "Huemac Escalona / Laura Machuca",
+      "thematic_tag": "cofradias",
+      "query": "hacienda de ganado vacuno caballos chinchorros rodeo hierro mayordomos",
+      "top_chunks": [
+        {
+          "chunk_id": "huamelula-1781-c06",
+          "doc_id": "huamelula-1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "folio_label": "635v–637r",
+          "score": 0.4844
+        },
+        {
+          "chunk_id": "tequisistlan-1781-c06",
+          "doc_id": "tequisistlan-1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "folio_label": "626v–629r",
+          "score": 0.4832
+        },
+        {
+          "chunk_id": "nexapa-1781-c04",
+          "doc_id": "nexapa-1781",
+          "curato": "Nexapa",
+          "year": 1781,
+          "folio_label": "618v–619r",
+          "score": 0.4827
+        }
+      ]
+    },
+    {
+      "id": "q-gastos-profanos",
+      "question": "¿Por qué prohibió el obispo gastos profanos, pólvora, comelitonas y velorios nocturnos?",
+      "author_focus": "Huemac Escalona / Marta Martín",
+      "thematic_tag": "gastos_profanos",
+      "query": "gastos profanos pólvora almuerzos comidas refrescos comelitonas velar difuntos",
+      "top_chunks": [
+        {
+          "chunk_id": "acayucan-1779-c13",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.4927
+        },
+        {
+          "chunk_id": "yalalag-1778-c07",
+          "doc_id": "yalalag-1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.4753
+        },
+        {
+          "chunk_id": "acayucan-1779-c10",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.4735
+        }
+      ]
+    },
+    {
+      "id": "q-azotes-castigos",
+      "question": "¿Por qué delitos se aplicaban azotes a los indígenas y quién los ejecutaba?",
+      "author_focus": "Marta Martín / Huemac Escalona",
+      "thematic_tag": "castigos_delitos",
+      "query": "azotes castigo delitos embriaguez idolatrías topil picota alcalde mayor",
+      "top_chunks": [
+        {
+          "chunk_id": "tabaa-1784-c05",
+          "doc_id": "tabaa-1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "folio_label": "880v",
+          "score": 0.5556
+        },
+        {
+          "chunk_id": "tabaa-1784-c02",
+          "doc_id": "tabaa-1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "folio_label": "880r",
+          "score": 0.5383
+        },
+        {
+          "chunk_id": "tabaa-1784-c04",
+          "doc_id": "tabaa-1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "folio_label": "880v",
+          "score": 0.5044
+        }
+      ]
+    },
+    {
+      "id": "q-escuelas-castellano",
+      "question": "¿Cómo funcionaban las escuelas de primeras letras y castellano y el pago a maestros?",
+      "author_focus": "Laura Machuca / Marta Martín / Selene García",
+      "thematic_tag": "escuelas_doctrina",
+      "query": "escuelas de niños castellanos maestros salario enseñanza doctrina cristiana catecismo",
+      "top_chunks": [
+        {
+          "chunk_id": "tlacochahuaya-1778-c08",
+          "doc_id": "tlacochahuaya-1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5753
+        },
+        {
+          "chunk_id": "tequisistlan-1781-c04",
+          "doc_id": "tequisistlan-1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "folio_label": "625v–626r",
+          "score": 0.4847
+        },
+        {
+          "chunk_id": "tabaa-1784-c06",
+          "doc_id": "tabaa-1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "folio_label": "880v–881r",
+          "score": 0.4833
+        }
+      ]
+    },
+    {
+      "id": "q-aranceles-obvenciones",
+      "question": "¿Qué aranceles, obvenciones, sinodales y derechos de matrimonio se cobraban por castas?",
+      "author_focus": "Álvaro Alcántara / Laura Machuca / Marta Martín",
+      "thematic_tag": "aranceles_obvenciones",
+      "query": "arancel obvenciones sinodales derechos parroquiales españoles mestizos negros mulatos chinos",
+      "top_chunks": [
+        {
+          "chunk_id": "acayucan-1779-c10",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.6239
+        },
+        {
+          "chunk_id": "yalalag-1778-c06",
+          "doc_id": "yalalag-1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5579
+        },
+        {
+          "chunk_id": "tlacochahuaya-1778-c11",
+          "doc_id": "tlacochahuaya-1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.4933
+        }
+      ]
+    },
+    {
+      "id": "q-lenguas-indigenas",
+      "question": "¿Qué exigencias lingüísticas existían sobre idioma mexicano, zapoteco y vicarios?",
+      "author_focus": "Marta Martín / Álvaro Alcántara",
+      "thematic_tag": "lenguas_indigenas",
+      "query": "idioma mexicano zapoteco nexitzo lengua vicario en idioma",
+      "top_chunks": [
+        {
+          "chunk_id": "guaxolotitlan-1780-c04",
+          "doc_id": "guaxolotitlan-1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "folio_label": "277v",
+          "score": 0.4327
+        },
+        {
+          "chunk_id": "tequisistlan-1781-c05",
+          "doc_id": "tequisistlan-1781",
+          "curato": "Tequisitlán",
+          "year": 1781,
+          "folio_label": "626r–626v",
+          "score": 0.4199
+        },
+        {
+          "chunk_id": "tabaa-1784-c05",
+          "doc_id": "tabaa-1784",
+          "curato": "Tabaa",
+          "year": 1784,
+          "folio_label": "880v",
+          "score": 0.4196
+        }
+      ]
+    },
+    {
+      "id": "q-llaves-sacristia",
+      "question": "¿Quién debía custodiar las llaves del sagrario, bautisterio y vasos sagrados?",
+      "author_focus": "Marta Martín / Laura Machuca",
+      "thematic_tag": "liturgia_objetos",
+      "query": "llaves sagrario pila bautismal santos óleos vasos sagrados sacristanes plata cáliz",
+      "top_chunks": [
+        {
+          "chunk_id": "tlacochahuaya-1778-c10",
+          "doc_id": "tlacochahuaya-1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5789
+        },
+        {
+          "chunk_id": "acayucan-1779-c02",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.5779
+        },
+        {
+          "chunk_id": "yalalag-1778-c02",
+          "doc_id": "yalalag-1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5418
+        }
+      ]
+    },
+    {
+      "id": "q-matrimonios-deposito",
+      "question": "¿Cómo intervenían los curas en noviazgos prolongados, cohabitación y depósito de mujeres?",
+      "author_focus": "Selene García / Laura Machuca",
+      "thematic_tag": "castigos_delitos",
+      "query": "tratados de casar depositar novia matrimonio viudas solteras comprar mujeres",
+      "top_chunks": [
+        {
+          "chunk_id": "huamelula-1781-c05",
+          "doc_id": "huamelula-1781",
+          "curato": "Huamelula",
+          "year": 1781,
+          "folio_label": "635v",
+          "score": 0.5546
+        },
+        {
+          "chunk_id": "tlacochahuaya-1778-c09",
+          "doc_id": "tlacochahuaya-1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.5055
+        },
+        {
+          "chunk_id": "acayucan-1779-c07",
+          "doc_id": "acayucan-1779",
+          "curato": "Acayucan",
+          "year": 1779,
+          "folio_label": "s/f",
+          "score": 0.4855
+        }
+      ]
+    },
+    {
+      "id": "q-gobierno-indigena",
+      "question": "¿Qué papel tenían la república, justicias, mandones y principales en la publicación de autos?",
+      "author_focus": "Selene García / Marta Martín",
+      "thematic_tag": "gobierno_indigena",
+      "query": "república justicias mandones principales gobernador alcalde publicación auto de visita",
+      "top_chunks": [
+        {
+          "chunk_id": "yalalag-1778-c09",
+          "doc_id": "yalalag-1778",
+          "curato": "Yalalag",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.4843
+        },
+        {
+          "chunk_id": "tlacochahuaya-1778-c17",
+          "doc_id": "tlacochahuaya-1778",
+          "curato": "Tlacochahuaya",
+          "year": 1778,
+          "folio_label": "s/f",
+          "score": 0.4644
+        },
+        {
+          "chunk_id": "guaxolotitlan-1780-c08",
+          "doc_id": "guaxolotitlan-1780",
+          "curato": "Guaxolotitlán",
+          "year": 1780,
+          "folio_label": "278v",
+          "score": 0.4555
+        }
+      ]
+    }
+  ]
+}
