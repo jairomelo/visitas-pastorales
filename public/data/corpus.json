@@ -790,9 +790,9 @@
       "archive_ref": "AGI, México, 2588, sin foliación",
       "source_file": "AGI, México, 2588, Visita del obispo a Acayucan.md",
       "license": "CC BY-NC 4.0",
-      "researcher": "Transcripción pendiente de atribución",
-      "attribution_source": "pending",
-      "attributed": false,
+      "researcher": "Álvaro Alcántara",
+      "attribution_source": "attribution.json",
+      "attributed": true,
       "editorial_notes": [
         "Documento en formato de resumen anotado conservado sin foliación en AGI, México, 2588.",
         "Nota editorial sobre Soteapan y Mecayapan: [1] Esta determinación llama la atención porque de hecho, esos dos pueblos hasta el día de hoy son de habla zoque, aunque muy probablemente sean",
@@ -1182,9 +1182,9 @@
       "archive_ref": "AGI, México, 2588, Año de 1779 (30 fojas)",
       "source_file": "AGI, México, 2588 Obispo Chinameca 1779.md",
       "license": "CC BY-NC 4.0",
-      "researcher": "Transcripción pendiente de atribución",
-      "attribution_source": "pending",
-      "attributed": false,
+      "researcher": "Álvaro Alcántara",
+      "attribution_source": "attribution.json",
+      "attributed": true,
       "editorial_notes": [
         "Nota: Esta parece ser una constante en las cofradías de Acayucan: No hay cuentas claras, no se hacen las elecciones anualmente y no se llevan las cuentas en libros como es obligación del mayordomo."
       ],
@@ -2430,9 +2430,9 @@
       "archive_ref": "AGI, México, 2588, N. 20, ff. 879r–881r",
       "source_file": "informe sobre azotes cura de Tabaa, 1784.md",
       "license": "CC BY-NC 4.0",
-      "researcher": "Transcripción pendiente de atribución",
-      "attribution_source": "pending",
-      "attributed": false,
+      "researcher": "Álvaro Alcántara",
+      "attribution_source": "attribution.json",
+      "attributed": true,
       "editorial_notes": [],
       "chunks": [
         {
