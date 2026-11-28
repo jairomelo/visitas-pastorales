@@ -158,23 +158,14 @@
         style: {
           version: 8,
           sources: {
-            carto: {
-              type: 'raster',
-              tiles: [
-                'https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                'https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-              ],
+            "raster-tiles": {
+              type: "raster",
+              tiles: ["https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2025_3857/default/g/{z}/{y}/{x}.jpg"],
               tileSize: 256,
-              attribution: '&copy; OpenStreetMap &copy; CARTO',
+              attribution: "<a href=\"https://cloudless.eox.at\">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
             },
           },
-          layers: [
-            {
-              id: 'carto-base',
-              type: 'raster',
-              source: 'carto',
-            },
-          ],
+          layers: [{ id: "raster-layer", type: "raster", source: "raster-tiles" }],
         },
         center: [-95.65, 17.08],
         zoom: 7.2,
