@@ -222,7 +222,7 @@
     {
       "chunk_id": "acayucan-1779-c14",
       "doc_id": "acayucan-1779",
-      "scale": 0.00205473
+      "scale": 0.00208334
     },
     {
       "chunk_id": "acayucan-1779-c15",
@@ -232,7 +232,7 @@
     {
       "chunk_id": "chinameca-1779-c01",
       "doc_id": "chinameca-1779",
-      "scale": 0.0022745
+      "scale": 0.00231221
     },
     {
       "chunk_id": "chinameca-1779-c02",
@@ -257,7 +257,7 @@
     {
       "chunk_id": "chinameca-1779-c06",
       "doc_id": "chinameca-1779",
-      "scale": 0.00196034
+      "scale": 0.00199523
     },
     {
       "chunk_id": "chinameca-1779-c07",
@@ -307,7 +307,7 @@
     {
       "chunk_id": "nexapa-1781-c01",
       "doc_id": "nexapa-1781",
-      "scale": 0.00187134
+      "scale": 0.0018679
     },
     {
       "chunk_id": "nexapa-1781-c02",
@@ -342,12 +342,12 @@
     {
       "chunk_id": "nexapa-1781-c08",
       "doc_id": "nexapa-1781",
-      "scale": 0.00208788
+      "scale": 0.00206514
     },
     {
       "chunk_id": "tequisistlan-1781-c01",
       "doc_id": "tequisistlan-1781",
-      "scale": 0.00203527
+      "scale": 0.00202428
     },
     {
       "chunk_id": "tequisistlan-1781-c02",
@@ -397,7 +397,7 @@
     {
       "chunk_id": "tequisistlan-1781-c11",
       "doc_id": "tequisistlan-1781",
-      "scale": 0.0021383
+      "scale": 0.00208007
     },
     {
       "chunk_id": "huamelula-1781-c01",
@@ -510,7 +510,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.7247
+        "score": 0.7258
       },
       {
         "chunk_id": "huamelula-1781-c01",
@@ -530,7 +530,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.701
+        "score": 0.7011
       },
       {
         "chunk_id": "guaxolotitlan-1780-c01",
@@ -1384,7 +1384,7 @@
         "year": 1781,
         "section_title": "Certificación (10 de septiembre de 1783)",
         "folio_label": "621r",
-        "score": 0.7391
+        "score": 0.7318
       },
       {
         "chunk_id": "tequisistlan-1781-c11",
@@ -1394,7 +1394,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.7122
+        "score": 0.7176
       },
       {
         "chunk_id": "yalalag-1778-c12",
@@ -1436,7 +1436,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.7626
+        "score": 0.7611
       },
       {
         "chunk_id": "nexapa-1781-c01",
@@ -1446,7 +1446,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.7602
+        "score": 0.7579
       },
       {
         "chunk_id": "huamelula-1781-c01",
@@ -1944,7 +1944,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.7049
+        "score": 0.7003
       }
     ],
     "yalalag-1778-c11": [
@@ -2001,16 +2001,6 @@
     ],
     "yalalag-1778-c12": [
       {
-        "chunk_id": "nexapa-1781-c08",
-        "doc_id": "nexapa-1781",
-        "curato": "Nexapa",
-        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
-        "year": 1781,
-        "section_title": "Certificación (10 de septiembre de 1783)",
-        "folio_label": "621r",
-        "score": 0.7131
-      },
-      {
         "chunk_id": "tlacochahuaya-1778-c18",
         "doc_id": "tlacochahuaya-1778",
         "curato": "Tlacochahuaya",
@@ -2021,6 +2011,16 @@
         "score": 0.7053
       },
       {
+        "chunk_id": "nexapa-1781-c08",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Certificación (10 de septiembre de 1783)",
+        "folio_label": "621r",
+        "score": 0.701
+      },
+      {
         "chunk_id": "tequisistlan-1781-c11",
         "doc_id": "tequisistlan-1781",
         "curato": "Tequisitlán",
@@ -2028,7 +2028,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.6947
+        "score": 0.6973
       },
       {
         "chunk_id": "huamelula-1781-c11",
@@ -2060,7 +2060,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.8067
+        "score": 0.8101
       },
       {
         "chunk_id": "guaxolotitlan-1780-c01",
@@ -2083,16 +2083,6 @@
         "score": 0.7546
       },
       {
-        "chunk_id": "chinameca-1779-c01",
-        "doc_id": "chinameca-1779",
-        "curato": "Chinameca",
-        "curato_display": "Chinameca y pueblos sujetos",
-        "year": 1779,
-        "section_title": "Encabezado y nómina de pueblos del curato",
-        "folio_label": "s/f",
-        "score": 0.7394
-      },
-      {
         "chunk_id": "yalalag-1778-c01",
         "doc_id": "yalalag-1778",
         "curato": "Yalalag",
@@ -2100,6 +2090,16 @@
         "year": 1778,
         "section_title": "Encabezado y proemio",
         "folio_label": "s/f",
+        "score": 0.7371
+      },
+      {
+        "chunk_id": "nexapa-1781-c01",
+        "doc_id": "nexapa-1781",
+        "curato": "Nexapa",
+        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "year": 1781,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "616r–616v",
         "score": 0.7371
       }
     ],
@@ -2736,7 +2736,7 @@
         "year": 1781,
         "section_title": "Providencia 5 (Cofradías, haciendas y hermandades)",
         "folio_label": "626v–629r",
-        "score": 0.6516
+        "score": 0.6514
       },
       {
         "chunk_id": "tequisistlan-1781-c07",
@@ -2746,7 +2746,7 @@
         "year": 1781,
         "section_title": "Providencia 6 (Hermandades de Zapotitlán)",
         "folio_label": "629r–629v",
-        "score": 0.6385
+        "score": 0.6347
       },
       {
         "chunk_id": "tequisistlan-1781-c11",
@@ -2756,7 +2756,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.6332
+        "score": 0.6282
       },
       {
         "chunk_id": "tequisistlan-1781-c01",
@@ -2766,7 +2766,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.6057
+        "score": 0.6028
       },
       {
         "chunk_id": "yalalag-1778-c11",
@@ -2776,7 +2776,7 @@
         "year": 1778,
         "section_title": "Otrosí sobre cuentas de cofradías y ornamentos",
         "folio_label": "s/f",
-        "score": 0.6032
+        "score": 0.6014
       }
     ],
     "acayucan-1779-c15": [
@@ -2833,16 +2833,6 @@
     ],
     "chinameca-1779-c01": [
       {
-        "chunk_id": "acayucan-1779-c01",
-        "doc_id": "acayucan-1779",
-        "curato": "Acayucan",
-        "curato_display": "San Martín Acayucan",
-        "year": 1779,
-        "section_title": "Encabezado y proemio (Resumen)",
-        "folio_label": "s/f",
-        "score": 0.7394
-      },
-      {
         "chunk_id": "nexapa-1781-c01",
         "doc_id": "nexapa-1781",
         "curato": "Nexapa",
@@ -2850,17 +2840,17 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.7373
+        "score": 0.7364
       },
       {
-        "chunk_id": "tequisistlan-1781-c01",
-        "doc_id": "tequisistlan-1781",
-        "curato": "Tequisitlán",
-        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
-        "year": 1781,
-        "section_title": "Encabezado y proemio",
-        "folio_label": "623r–623v",
-        "score": 0.7115
+        "chunk_id": "acayucan-1779-c01",
+        "doc_id": "acayucan-1779",
+        "curato": "Acayucan",
+        "curato_display": "San Martín Acayucan",
+        "year": 1779,
+        "section_title": "Encabezado y proemio (Resumen)",
+        "folio_label": "s/f",
+        "score": 0.7306
       },
       {
         "chunk_id": "huamelula-1781-c01",
@@ -2870,17 +2860,27 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "632r–633r",
-        "score": 0.7111
+        "score": 0.7121
       },
       {
-        "chunk_id": "nexapa-1781-c08",
-        "doc_id": "nexapa-1781",
-        "curato": "Nexapa",
-        "curato_display": "Santo Domingo Nexapa / San Bartolomé Yautepec",
+        "chunk_id": "tequisistlan-1781-c01",
+        "doc_id": "tequisistlan-1781",
+        "curato": "Tequisitlán",
+        "curato_display": "Tequisistlán / Santa María Asunción Tlacolula",
         "year": 1781,
-        "section_title": "Certificación (10 de septiembre de 1783)",
-        "folio_label": "621r",
-        "score": 0.6832
+        "section_title": "Encabezado y proemio",
+        "folio_label": "623r–623v",
+        "score": 0.704
+      },
+      {
+        "chunk_id": "guaxolotitlan-1780-c01",
+        "doc_id": "guaxolotitlan-1780",
+        "curato": "Guaxolotitlán",
+        "curato_display": "San Pablo Guaxolotitlán (Huitzo)",
+        "year": 1780,
+        "section_title": "Encabezado y proemio",
+        "folio_label": "227r",
+        "score": 0.6719
       }
     ],
     "chinameca-1779-c02": [
@@ -3100,7 +3100,7 @@
         "year": 1778,
         "section_title": "Exhortación final y publicación",
         "folio_label": "s/f",
-        "score": 0.5696
+        "score": 0.5462
       },
       {
         "chunk_id": "acayucan-1779-c01",
@@ -3110,7 +3110,7 @@
         "year": 1779,
         "section_title": "Encabezado y proemio (Resumen)",
         "folio_label": "s/f",
-        "score": 0.5635
+        "score": 0.5438
       },
       {
         "chunk_id": "huamelula-1781-c04",
@@ -3120,7 +3120,7 @@
         "year": 1781,
         "section_title": "Providencia 3 (Escuelas y depósito de mujeres)",
         "folio_label": "635r–635v",
-        "score": 0.5502
+        "score": 0.5432
       },
       {
         "chunk_id": "acayucan-1779-c11",
@@ -3130,7 +3130,7 @@
         "year": 1779,
         "section_title": "Providencia 10 (Cofradías, hermandades y ganado)",
         "folio_label": "s/f",
-        "score": 0.5381
+        "score": 0.522
       },
       {
         "chunk_id": "nexapa-1781-c07",
@@ -3140,7 +3140,7 @@
         "year": 1781,
         "section_title": "Cláusula final y publicación",
         "folio_label": "620r–621r",
-        "score": 0.5363
+        "score": 0.5174
       }
     ],
     "chinameca-1779-c07": [
@@ -3224,7 +3224,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.7502
+        "score": 0.7552
       },
       {
         "chunk_id": "yalalag-1778-c01",
@@ -3244,7 +3244,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.7192
+        "score": 0.7172
       }
     ],
     "guaxolotitlan-1780-c02": [
@@ -3578,7 +3578,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.69
+        "score": 0.6907
       },
       {
         "chunk_id": "yalalag-1778-c12",
@@ -3598,7 +3598,7 @@
         "year": 1781,
         "section_title": "Certificación (10 de septiembre de 1783)",
         "folio_label": "621r",
-        "score": 0.6553
+        "score": 0.6483
       },
       {
         "chunk_id": "yalalag-1778-c10",
@@ -3620,7 +3620,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "632r–633r",
-        "score": 0.7897
+        "score": 0.7885
       },
       {
         "chunk_id": "tequisistlan-1781-c01",
@@ -3630,7 +3630,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.7652
+        "score": 0.7666
       },
       {
         "chunk_id": "yalalag-1778-c01",
@@ -3640,17 +3640,7 @@
         "year": 1778,
         "section_title": "Encabezado y proemio",
         "folio_label": "s/f",
-        "score": 0.7602
-      },
-      {
-        "chunk_id": "chinameca-1779-c01",
-        "doc_id": "chinameca-1779",
-        "curato": "Chinameca",
-        "curato_display": "Chinameca y pueblos sujetos",
-        "year": 1779,
-        "section_title": "Encabezado y nómina de pueblos del curato",
-        "folio_label": "s/f",
-        "score": 0.7373
+        "score": 0.7579
       },
       {
         "chunk_id": "acayucan-1779-c01",
@@ -3660,7 +3650,17 @@
         "year": 1779,
         "section_title": "Encabezado y proemio (Resumen)",
         "folio_label": "s/f",
-        "score": 0.7366
+        "score": 0.7371
+      },
+      {
+        "chunk_id": "chinameca-1779-c01",
+        "doc_id": "chinameca-1779",
+        "curato": "Chinameca",
+        "curato_display": "Chinameca y pueblos sujetos",
+        "year": 1779,
+        "section_title": "Encabezado y nómina de pueblos del curato",
+        "folio_label": "s/f",
+        "score": 0.7364
       }
     ],
     "nexapa-1781-c02": [
@@ -3984,17 +3984,7 @@
         "year": 1778,
         "section_title": "Certificación de copia (1783)",
         "folio_label": "s/f",
-        "score": 0.7391
-      },
-      {
-        "chunk_id": "yalalag-1778-c12",
-        "doc_id": "yalalag-1778",
-        "curato": "Yalalag",
-        "curato_display": "San Juan Bautista Yalalag",
-        "year": 1778,
-        "section_title": "Certificación de copia (1783)",
-        "folio_label": "s/f",
-        "score": 0.7131
+        "score": 0.7318
       },
       {
         "chunk_id": "tequisistlan-1781-c11",
@@ -4004,7 +3994,17 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.7003
+        "score": 0.7085
+      },
+      {
+        "chunk_id": "yalalag-1778-c12",
+        "doc_id": "yalalag-1778",
+        "curato": "Yalalag",
+        "curato_display": "San Juan Bautista Yalalag",
+        "year": 1778,
+        "section_title": "Certificación de copia (1783)",
+        "folio_label": "s/f",
+        "score": 0.701
       },
       {
         "chunk_id": "huamelula-1781-c11",
@@ -4014,7 +4014,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "639r",
-        "score": 0.6871
+        "score": 0.6793
       },
       {
         "chunk_id": "huamelula-1781-c01",
@@ -4024,7 +4024,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "632r–633r",
-        "score": 0.6849
+        "score": 0.6757
       }
     ],
     "tequisistlan-1781-c01": [
@@ -4036,7 +4036,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "632r–633r",
-        "score": 0.8074
+        "score": 0.8116
       },
       {
         "chunk_id": "acayucan-1779-c01",
@@ -4046,7 +4046,7 @@
         "year": 1779,
         "section_title": "Encabezado y proemio (Resumen)",
         "folio_label": "s/f",
-        "score": 0.8067
+        "score": 0.8101
       },
       {
         "chunk_id": "nexapa-1781-c01",
@@ -4056,7 +4056,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.7652
+        "score": 0.7666
       },
       {
         "chunk_id": "yalalag-1778-c01",
@@ -4066,7 +4066,7 @@
         "year": 1778,
         "section_title": "Encabezado y proemio",
         "folio_label": "s/f",
-        "score": 0.7626
+        "score": 0.7611
       },
       {
         "chunk_id": "guaxolotitlan-1780-c01",
@@ -4076,7 +4076,7 @@
         "year": 1780,
         "section_title": "Encabezado y proemio",
         "folio_label": "227r",
-        "score": 0.7502
+        "score": 0.7552
       }
     ],
     "tequisistlan-1781-c02": [
@@ -4326,7 +4326,7 @@
         "year": 1779,
         "section_title": "Auto de entablación de festividades y misas (15 de febrero de 1779)",
         "folio_label": "s/f",
-        "score": 0.6516
+        "score": 0.6514
       },
       {
         "chunk_id": "nexapa-1781-c04",
@@ -4556,7 +4556,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "639r",
-        "score": 0.7581
+        "score": 0.7646
       },
       {
         "chunk_id": "tlacochahuaya-1778-c18",
@@ -4566,17 +4566,7 @@
         "year": 1778,
         "section_title": "Certificación de copia (1783)",
         "folio_label": "s/f",
-        "score": 0.7122
-      },
-      {
-        "chunk_id": "yalalag-1778-c10",
-        "doc_id": "yalalag-1778",
-        "curato": "Yalalag",
-        "curato_display": "San Juan Bautista Yalalag",
-        "year": 1778,
-        "section_title": "Exhortación final y publicación",
-        "folio_label": "s/f",
-        "score": 0.7049
+        "score": 0.7176
       },
       {
         "chunk_id": "nexapa-1781-c08",
@@ -4586,17 +4576,27 @@
         "year": 1781,
         "section_title": "Certificación (10 de septiembre de 1783)",
         "folio_label": "621r",
-        "score": 0.7003
+        "score": 0.7085
       },
       {
-        "chunk_id": "yalalag-1778-c12",
+        "chunk_id": "yalalag-1778-c10",
         "doc_id": "yalalag-1778",
         "curato": "Yalalag",
         "curato_display": "San Juan Bautista Yalalag",
         "year": 1778,
-        "section_title": "Certificación de copia (1783)",
+        "section_title": "Exhortación final y publicación",
         "folio_label": "s/f",
-        "score": 0.6947
+        "score": 0.7003
+      },
+      {
+        "chunk_id": "tlacochahuaya-1778-c17",
+        "doc_id": "tlacochahuaya-1778",
+        "curato": "Tlacochahuaya",
+        "curato_display": "San Jerónimo Tlacochahuaya",
+        "year": 1778,
+        "section_title": "Exhortación final y publicación",
+        "folio_label": "s/f",
+        "score": 0.6973
       }
     ],
     "huamelula-1781-c01": [
@@ -4608,7 +4608,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "623r–623v",
-        "score": 0.8074
+        "score": 0.8116
       },
       {
         "chunk_id": "nexapa-1781-c01",
@@ -4618,7 +4618,7 @@
         "year": 1781,
         "section_title": "Encabezado y proemio",
         "folio_label": "616r–616v",
-        "score": 0.7897
+        "score": 0.7885
       },
       {
         "chunk_id": "guaxolotitlan-1780-c01",
@@ -5128,7 +5128,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.7581
+        "score": 0.7646
       },
       {
         "chunk_id": "guaxolotitlan-1780-c08",
@@ -5492,7 +5492,7 @@
         "year": 1781,
         "section_title": "Diligencia de publicación y certificación (1781–1783)",
         "folio_label": "631v",
-        "score": 0.6733
+        "score": 0.6723
       },
       {
         "chunk_id": "tlacochahuaya-1778-c18",

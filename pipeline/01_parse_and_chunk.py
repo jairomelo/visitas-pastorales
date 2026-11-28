@@ -18,12 +18,12 @@ from pipeline.config import (
 PALEOGRAPHIC_REPLACEMENTS: list[tuple[str, str]] = [
     (r"\[([^\[\]]+)\]", r"\1"),  # expand [us], [ño], [ilustrisimo] -> us, ño, ilustrisimo
     (r"\bSn\.", "San"),
-    (r"\bS\.?\s*M\.?\s*C\.?\s*(?:J\.|Va\.?|)?", "Su Majestad Católica"),
-    (r"\bS\.?\s*S\.?\s*Y\.?", "Su Señoría Ilustrísima"),
-    (r"\bS\.?\s*Il(?:ustrisi)?ma\b", "Su Ilustrísima"),
-    (r"\bV\.?\s*S\.?\b", "Vuestra Señoría"),
-    (r"\bFr\.?\s*", "Fray "),
-    (r"\bD\.?\s*n\b", "Don"),
+    (r"\bS\.\s*M\.\s*C\.(?:\s*(?:J|Va)\.)?", "Su Majestad Católica"),
+    (r"\bS\.\s*S\.\s*Y\.?", "Su Señoría Ilustrísima"),
+    (r"\bS\.\s*Il(?:ustrisi)?ma\b", "Su Ilustrísima"),
+    (r"\bV\.\s*S\.\b", "Vuestra Señoría"),
+    (r"\bFr\.\s*", "Fray "),
+    (r"\bD\.\s*n\b", "Don"),
     (r"\bDn\.", "Don"),
     (r"\bYglesia\b", "Iglesia"),
     (r"\byndios\b", "indios"),

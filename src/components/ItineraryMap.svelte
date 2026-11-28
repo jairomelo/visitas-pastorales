@@ -699,4 +699,9 @@
     outline: 3px solid #1f1b16;
     z-index: 10;
   }
+
+  :global(.maplibregl-ctrl-attrib a) {
+    text-decoration: underline !important;
+    color: var(--accent) !important;
+  }
 </style>
