@@ -281,12 +281,16 @@ def build_places_geojson(docs: list[dict[str, Any]]) -> dict[str, Any]:
         elif name == "Tabaa":
             norm_terms.append("tabaa")
 
+        term_regex = re.compile(
+            r"\b(?:" + "|".join(re.escape(t) for t in sorted(set(norm_terms))) + r")\b"
+        )
+
         mentioned_chunks = []
         actor_ids = set()
         for d in docs:
             for c in d["chunks"]:
                 hay = normalize_match_key(c["normalized_text"] + " " + c["verbatim_text"])
-                if any(term in hay for term in norm_terms):
+                if term_regex.search(hay):
                     mentioned_chunks.append({
                         "doc_id": d["doc_id"],
                         "chunk_id": c["chunk_id"],

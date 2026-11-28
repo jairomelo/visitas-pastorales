@@ -4,6 +4,12 @@ Todos los cambios notables de este proyecto se documentarán en este archivo sig
 
 ## [Unreleased]
 
+### Added
+- Sección lateral **Lugares mencionados (n)** en `/documento/[slug]` con enlaces al mapa (`/mapa?curato=...`) y saltos directos por folio (`#chunk_id`) dentro del documento.
+
+### Fixed
+- Coincidencia por límites de palabra en `pipeline/02_extract_entities.py` (`build_places_geojson`) para evitar falsos positivos de subcadena (p. ej. `Oteapan` dentro de `Soteapan`).
+
 ## [0.1.0-pre-alpha] - 2026-11-27
 
 ### Added

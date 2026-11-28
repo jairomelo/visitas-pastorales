@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DocumentReader from '../../components/DocumentReader.svelte';
-import { loadActors, loadCorpus, loadVectorMeta } from '../../lib/data';
+import { loadActors, loadCorpus, loadPlaces, loadVectorMeta } from '../../lib/data';
+import type { DocumentPlaceMention } from '../../lib/types';
 
 export function getStaticPaths() {
   const corpus = loadCorpus();
@@ -14,9 +15,39 @@ export function getStaticPaths() {
 const { doc } = Astro.props;
 const corpus = loadCorpus();
 const actorsData = loadActors();
+const placesData = loadPlaces();
 const vectorMeta = loadVectorMeta();
 
 const docActors = actorsData.actors.filter((a) => a.doc_ids.includes(doc.doc_id));
+const docPlaces: DocumentPlaceMention[] = placesData.features
+  .map((f) => {
+    const p = f.properties;
+    const mentions = p.mentioned_in_chunks
+      .filter((m) => m.doc_id === doc.doc_id)
+      .map((m) => ({
+        chunk_id: m.chunk_id,
+        folio: m.folio,
+        section_title: m.section_title,
+      }));
+    if (mentions.length === 0) return null;
+    return {
+      place_id: p.place_id,
+      curato: p.curato,
+      place_type: p.place_type,
+      partido: p.partido,
+      intendencia: p.intendencia,
+      mentions,
+    };
+  })
+  .filter((x): x is DocumentPlaceMention => x !== null)
+  .sort((a, b) => {
+    if (a.place_type !== b.place_type) {
+      if (a.place_type === 'cabecera') return -1;
+      if (b.place_type === 'cabecera') return 1;
+    }
+    return a.curato.localeCompare(b.curato, 'es');
+  });
+
 const relatedByChunk: Record<string, typeof vectorMeta.related[string]> = {};
 for (const c of doc.chunks) {
   relatedByChunk[c.chunk_id] = vectorMeta.related[c.chunk_id] ?? [];
@@ -37,6 +68,7 @@ const nextDoc =
     doc={doc}
     thematicTags={corpus.thematic_tags}
     docActors={docActors}
+    docPlaces={docPlaces}
     relatedByChunk={relatedByChunk}
     prevDoc={prevDoc}
     nextDoc={nextDoc}

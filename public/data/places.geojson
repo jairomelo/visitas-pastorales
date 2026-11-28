@@ -388,15 +388,9 @@
         "visit_date_display": "Año de 1779",
         "year": 1779,
         "itinerary_order": 4,
-        "chunk_count": 3,
+        "chunk_count": 2,
         "actor_count": 2,
         "mentioned_in_chunks": [
-          {
-            "doc_id": "acayucan-1779",
-            "chunk_id": "acayucan-1779-c03",
-            "folio": "s/f",
-            "section_title": "Providencia 2"
-          },
           {
             "doc_id": "chinameca-1779",
             "chunk_id": "chinameca-1779-c01",

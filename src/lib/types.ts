@@ -161,3 +161,16 @@ export interface PlacesGeoJSON {
   type: 'FeatureCollection';
   features: PlaceFeature[];
 }
+
+export interface DocumentPlaceMention {
+  place_id: string;
+  curato: string;
+  place_type: 'cabecera' | 'sujeto' | 'informe';
+  partido: string;
+  intendencia: string;
+  mentions: Array<{
+    chunk_id: string;
+    folio: string;
+    section_title: string;
+  }>;
+}

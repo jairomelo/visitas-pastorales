@@ -5,14 +5,27 @@
     TRANSCRIPTION_TYPE_LABELS,
     buildAcademicCitation,
   } from '../lib/citations';
-  import type { ActorRecord, CorpusChunk, CorpusDocument, RelatedPassage } from '../lib/types';
+  import type {
+    ActorRecord,
+    CorpusChunk,
+    CorpusDocument,
+    DocumentPlaceMention,
+    RelatedPassage,
+  } from '../lib/types';
 
   export let doc: CorpusDocument;
   export let thematicTags: Record<string, string>;
   export let docActors: ActorRecord[];
+  export let docPlaces: DocumentPlaceMention[] = [];
   export let relatedByChunk: Record<string, RelatedPassage[]>;
   export let prevDoc: { slug: string; title: string } | null = null;
   export let nextDoc: { slug: string; title: string } | null = null;
+
+  const PLACE_TYPE_LABELS: Record<string, string> = {
+    cabecera: 'Cabecera',
+    sujeto: 'Pueblo sujeto',
+    informe: 'Informe',
+  };
 
   let textLayer: 'normalized' | 'verbatim' = 'normalized';
   let activeChunkId = doc.chunks[0]?.chunk_id ?? '';
@@ -134,7 +147,7 @@
 <div class="sr-only" aria-live="polite">{liveStatus}</div>
 
 <div class="reader-layout">
-  <aside class="reader-sidebar" aria-label="Navegación por folios y actores del documento">
+  <aside class="reader-sidebar" aria-label="Navegación por folios, actores y lugares del documento">
     <section class="card sidebar-block">
       <h2>Índice y folios ({doc.chunks.length})</h2>
       <ol class="folio-nav">
@@ -165,6 +178,41 @@
                 <strong>{actor.canonical_name}</strong>
               </a>
               <span class="actor-role">{actor.primary_role}</span>
+            </li>
+          {/each}
+        </ul>
+      {/if}
+    </section>
+
+    <section class="card sidebar-block">
+      <h2>Lugares mencionados ({docPlaces.length})</h2>
+      {#if docPlaces.length === 0}
+        <p class="muted-text">No se identificaron lugares del gacetero en este documento.</p>
+      {:else}
+        <ul class="actor-mini-list">
+          {#each docPlaces as place}
+            <li>
+              <a href={`/mapa?curato=${encodeURIComponent(place.curato)}`}>
+                <strong>{place.curato}</strong>
+              </a>
+              <span class="actor-role">
+                {PLACE_TYPE_LABELS[place.place_type] ?? place.place_type}
+                {#if place.partido} · Partido de {place.partido}{/if}
+              </span>
+              <div class="place-mentions-links">
+                {#each place.mentions.slice(0, 4) as pm}
+                  <a
+                    class="place-chunk-link"
+                    href={`#${pm.chunk_id}`}
+                    on:click={() => (activeChunkId = pm.chunk_id)}
+                  >
+                    f. {pm.folio}
+                  </a>
+                {/each}
+                {#if place.mentions.length > 4}
+                  <span class="actor-role">+{place.mentions.length - 4} más</span>
+                {/if}
+              </div>
             </li>
           {/each}
         </ul>
@@ -432,6 +480,30 @@
   .actor-role {
     font-size: 0.78rem;
     color: var(--ink-muted);
+  }
+
+  .place-mentions-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.25rem;
+    align-items: center;
+  }
+
+  .place-chunk-link {
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    border: 1px solid var(--border);
+    background: var(--bg-page);
+    color: var(--teal);
+    text-decoration: none;
+  }
+
+  .place-chunk-link:hover {
+    border-color: var(--teal);
+    background: var(--teal-soft);
   }
 
   .chunks-column {
