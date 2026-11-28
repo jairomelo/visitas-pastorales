@@ -12,9 +12,12 @@
         "obispado": "Oaxaca",
         "partido": "Oaxaca",
         "intendencia": "Oaxaca",
-        "alternate_names": ["San Jerónimo Tlacochahuaya"],
+        "alternate_names": ["San Jerónimo Tlacochahuaya", "San Geronimo Tlacochahuaya"],
         "gazetteer": "HGIS de las Indias",
-        "gazetteer_uri": "https://whgazetteer.org/entity/place:170013/"
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170013/",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
       }
     },
     {
@@ -26,44 +29,354 @@
       "properties": {
         "curato": "Yalalag",
         "obispado": "Oaxaca",
-        "partido": "",
+        "partido": "Villa Alta",
         "intendencia": "Oaxaca",
         "alternate_names": ["San Juan Yalalag", "San Juan Bautista Yalalag"],
         "gazetteer": "HGIS de las Indias",
-        "gazetteer_uri": "https://whgazetteer.org/entity/place:170745/" 
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:170745/",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
       }
     },
     {
-        "type": "Feature",
-        "geometry": {
-            "type": "Point",
-            "coordinates": [-95.603333, 16.399167]
-        },
-        "properties": {
-            "curato": "Tequisitlán",
-            "obispado": "Oaxaca",
-            "partido": "Tehuantepec",
-            "intendencia": "Oaxaca",
-            "alternate_names": ["Magdalena Tequisistlan"],
-            "gazetteer": "HGIS de las Indias",
-            "gazetteer_uri": ""
-        }
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.603333, 16.399167]
+      },
+      "properties": {
+        "curato": "Tequisitlán",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Tequisistlán", "Magdalena Tequisistlan", "Tequiasistlan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "",
+        "whg_id": "place:whg:14:1002660",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
     },
     {
-        "type": "Feature",
-        "geometry": {
-            "type": "Point",
-            "coordinates": [-95.665278, 16.025]
-        },
-        "properties": {
-            "curato": "Huamelula",
-            "obispado": "Oaxaca",
-            "partido": "Huatulco",
-            "intendencia": "Oaxaca",
-            "alternate_names": ["San Pedro Huamelula"],
-            "gazetteer": "HGIS de las Indias",
-            "gazetteer_uri": ""
-        }
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.665278, 16.025]
+      },
+      "properties": {
+        "curato": "Huamelula",
+        "obispado": "Oaxaca",
+        "partido": "Huatulco",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["San Pedro Huamelula", "Guamelula", "San Pedro Guamelula"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "",
+        "whg_id": "place:whg:14:1000152",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-96.8825, 17.276389]
+      },
+      "properties": {
+        "curato": "Guaxolotitlán",
+        "obispado": "Oaxaca",
+        "partido": "Guaxolotitlán (Huitzo)",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["San Pablo Guaxolotitlán", "San Pablo Huitzo", "San Pablo Huexolotitlan", "Guizo", "Huizo"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1000153/",
+        "whg_id": "place:whg:14:1000153",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.978333, 16.607778]
+      },
+      "properties": {
+        "curato": "Nexapa",
+        "obispado": "Oaxaca",
+        "partido": "Nexapa",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Santo Domingo Nexapa", "Nexapam", "Villa de Nejapa", "Nejapa de Madero"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002583/",
+        "whg_id": "place:whg:14:1002583",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.913889, 17.948056]
+      },
+      "properties": {
+        "curato": "Acayucan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Martín Acayucan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1000212/",
+        "whg_id": "place:whg:14:1000212",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.676944, 18.016944]
+      },
+      "properties": {
+        "curato": "Chinameca",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Juan Chinameca"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004150/",
+        "whg_id": "place:whg:14:1004150",
+        "place_type": "cabecera",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-96.208333, 17.304167]
+      },
+      "properties": {
+        "curato": "Tabaa",
+        "obispado": "Oaxaca",
+        "partido": "Villa Alta",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["San Juan Tabaá", "San Juan Tabaa"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002986/",
+        "whg_id": "place:whg:14:1002986",
+        "place_type": "informe",
+        "parent_curato": null,
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.973611, 16.428333]
+      },
+      "properties": {
+        "curato": "San Bartolomé Yautepec",
+        "obispado": "Oaxaca",
+        "partido": "Nexapa",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Yautepec", "San Bartolome Yautepec"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002609/",
+        "whg_id": "place:whg:14:1002609",
+        "place_type": "sujeto",
+        "parent_curato": "Nexapa",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.725833, 16.299444]
+      },
+      "properties": {
+        "curato": "Santa María Asunción Tlacolula",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Tlacolula", "Asunción Tlacolula (Tlacolulita)"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002402/",
+        "whg_id": "place:whg:14:1002402",
+        "place_type": "sujeto",
+        "parent_curato": "Tequisitlán",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.852778, 16.126944]
+      },
+      "properties": {
+        "curato": "Zapotitlán",
+        "obispado": "Oaxaca",
+        "partido": "Tehuantepec",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Santa María Zapotitlán"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1002405/",
+        "whg_id": "place:whg:14:1002405",
+        "place_type": "sujeto",
+        "parent_curato": "Tequisitlán",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-95.673611, 15.983889]
+      },
+      "properties": {
+        "curato": "Santiago Astata",
+        "obispado": "Oaxaca",
+        "partido": "Huatulco",
+        "intendencia": "Oaxaca",
+        "alternate_names": ["Astata"],
+        "gazetteer": "Navarro y Noriega (1963)",
+        "gazetteer_uri": "",
+        "place_type": "sujeto",
+        "parent_curato": "Huamelula",
+        "coord_precision": "referencia_bibliografica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.872778, 18.2325]
+      },
+      "properties": {
+        "curato": "Soteapan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Pedro Soteapan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004164/",
+        "whg_id": "place:whg:14:1004164",
+        "place_type": "sujeto",
+        "parent_curato": "Acayucan",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.840278, 18.218056]
+      },
+      "properties": {
+        "curato": "Mecayapan",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["Santiago Mecayapan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004156/",
+        "whg_id": "place:whg:14:1004156",
+        "place_type": "sujeto",
+        "parent_curato": "Acayucan",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.716389, 17.963889]
+      },
+      "properties": {
+        "curato": "Xaltipam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Francisco Xaltipam", "Jáltipan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004154/",
+        "whg_id": "place:whg:14:1004154",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.663889, 18.006389]
+      },
+      "properties": {
+        "curato": "Otiapam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Francisco Otiapam", "Oteapan", "San Pedro Oteapan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004161/",
+        "whg_id": "place:whg:14:1004161",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.636944, 17.995278]
+      },
+      "properties": {
+        "curato": "Cosoliacaque",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Felipe Cosoliacaque", "San Felipe y Santiago Cosoleacaque", "Cosoleacaque"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004151/",
+        "whg_id": "place:whg:14:1004151",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-94.726944, 18.138333]
+      },
+      "properties": {
+        "curato": "Minzapam",
+        "obispado": "Oaxaca",
+        "partido": "Acayucan",
+        "intendencia": "Veracruz",
+        "alternate_names": ["San Francisco Minzapam", "San Francisco Minzapan", "Minzapan"],
+        "gazetteer": "HGIS de las Indias",
+        "gazetteer_uri": "https://whgazetteer.org/entity/place:whg:14:1004157/",
+        "whg_id": "place:whg:14:1004157",
+        "place_type": "sujeto",
+        "parent_curato": "Chinameca",
+        "coord_precision": "hgis"
+      }
     }
   ]
 }
