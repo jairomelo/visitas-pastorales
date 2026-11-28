@@ -9,6 +9,7 @@ Todos los cambios notables de este proyecto se documentarán en este archivo sig
 
 ### Fixed
 - Coincidencia por límites de palabra en `pipeline/02_extract_entities.py` (`build_places_geojson`) para evitar falsos positivos de subcadena (p. ej. `Oteapan` dentro de `Soteapan`).
+- Scroll independiente y altura acotada al viewport en `.reader-sidebar` de `DocumentReader.svelte` para consultar **Actores** y **Lugares mencionados** sin depender del desplazamiento del cuerpo documental.
 
 ## [0.1.0-pre-alpha] - 2026-11-27
 

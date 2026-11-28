@@ -401,14 +401,21 @@
   .reader-sidebar {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 0.85rem;
     position: sticky;
     top: 1rem;
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.25rem;
   }
 
   @media (max-width: 900px) {
     .reader-sidebar {
       position: static;
+      max-height: none;
+      overflow-y: visible;
+      padding-right: 0;
     }
   }
 
@@ -424,7 +431,7 @@
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    max-height: 46vh;
+    max-height: 30vh;
     overflow-y: auto;
   }
 
@@ -465,8 +472,6 @@
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
-    max-height: 32vh;
-    overflow-y: auto;
   }
 
   .actor-mini-list li {
