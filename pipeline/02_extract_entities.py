@@ -110,7 +110,7 @@ def extract_doc_entities(doc: dict[str, Any]) -> dict[str, Any]:
         "Responde ÚNICAMENTE con un objeto JSON válido con estas dos claves:\n"
         "1. \"chunk_tags\": objeto que asigna a cada chunk_id una lista de etiquetas temáticas tomadas SOLO de esta lista exacta: "
         f"[{valid_tags}].\n"
-        "2. \"actors\": lista de menciones de personas históricas nombradas con nombre propio en el texto primario "
+        "2. \"actors\": lista de menciones de personas nombradas con nombre propio en el texto primario "
         "(obispos, curas, vicarios, notarios, mayordomos, caciques, alcaldes mayores, testadores). NO inventes personas ni uses notas editoriales. "
         "Cada elemento debe tener: {\"chunk_id\": str, \"nombre_textual\": str, \"rol\": str, "
         "\"tipo_clero\": \"secular\"|\"regular\"|\"laico\"|\"autoridad_civil\"|\"desconocido\", "
