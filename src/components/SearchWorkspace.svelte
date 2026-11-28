@@ -229,7 +229,7 @@
   </form>
 
   <div class="questions-block">
-    <p class="questions-heading">Preguntas analíticas de investigación (campos del equipo INAH):</p>
+    <p class="questions-heading">Preguntas analíticas de investigación:</p>
     <div class="questions-list">
       {#each questions as q}
         <button

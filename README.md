@@ -1,6 +1,6 @@
 # Visitas Pastorales de Oaxaca (1778–1784)
 
-Archivo digital y buscador híbrido sobre las visitas pastorales del obispo **Joseph Gregorio Alonso de Ortigosa** en el obispado de Antequera (Oaxaca y sur de Veracruz), a partir de transcripciones del **Archivo General de Indias (`AGI, México, 2588`)** preparadas por el equipo del INAH.
+Archivo digital y buscador híbrido sobre las visitas pastorales del obispo **Joseph Gregorio Alonso de Ortigosa** en el obispado de Antequera (Oaxaca y sur de Veracruz), a partir de transcripciones del **Archivo General de Indias (`AGI, México, 2588`)**.
 
 ## Características principales
 
